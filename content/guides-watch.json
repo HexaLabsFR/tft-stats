@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-02T00:03:25.042Z",
+ "checkedAt": "2026-12-03T05:21:30.662Z",
  "fichesUpdated": "2026-11-04",
  "changes": [
   {
@@ -7,7 +7,7 @@
    "source": "bunnymuffins",
    "title": "Tier list BunnyMuffins",
    "url": "https://bunnymuffins.lol/meta/",
-   "date": "2026-11-21",
+   "date": "2026-12-03",
    "seen": "2026-11-29"
   },
   {
@@ -21,26 +21,26 @@
   {
    "kind": "tierlist",
    "source": "tftacademy",
-   "title": "Tier list TFT Academy (patch 18.7)",
+   "title": "Tier list TFT Academy (patch 18.7b)",
    "url": "https://tftacademy.com/tierlist/comps",
-   "date": "2026-12-02",
-   "patch": "18.7",
+   "date": "2026-12-03",
+   "patch": "18.7b",
    "seen": "2026-11-06"
   },
   {
    "kind": "new",
    "source": "tftacademy",
-   "title": "Compo « foxtrot ahri »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-foxtrot-ahri",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
+   "title": "Compo « ahri alune »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-alune",
+   "date": "2026-12-03",
+   "seen": "2026-12-03"
   },
   {
    "kind": "new",
    "source": "tftacademy",
    "title": "Compo « goth baddie »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-goth-baddie",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -48,7 +48,7 @@
    "source": "tftacademy",
    "title": "Compo « ionic spazz »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -56,31 +56,7 @@
    "source": "tftacademy",
    "title": "Compo « ad juggs vayne »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-ad-juggs-vayne",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « hyperpop reroll »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « kda reroll »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-kda-reroll",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « pentakayle »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-pentakayle",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -88,7 +64,7 @@
    "source": "tftacademy",
    "title": "Compo « jhin flex »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-jhin-flex",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -96,71 +72,31 @@
    "source": "tftacademy",
    "title": "Compo « beach rock »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-beach-rock",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
    "kind": "new",
    "source": "tftacademy",
-   "title": "Compo « backstage access »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-backstage-access",
-   "date": "2026-12-02",
+   "title": "Compo « kda reroll »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-kda-reroll",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
    "kind": "new",
    "source": "tftacademy",
-   "title": "Compo « sad sax »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax",
-   "date": "2026-12-02",
+   "title": "Compo « hyperpop reroll »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
    "kind": "new",
    "source": "tftacademy",
-   "title": "Compo « slayer viego »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-slayer-viego",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « renata guards »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-renata-guards",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « draven viego »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-draven-viego",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « malzahar prodigy »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « ionic spark »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « lucian ez »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-lucian-ez",
-   "date": "2026-12-02",
+   "title": "Compo « pentakayle »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-pentakayle",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -168,7 +104,71 @@
    "source": "tftacademy",
    "title": "Compo « heartsteel »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « slayer viego »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-slayer-viego",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « backstage access »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-backstage-access",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « draven viego »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-draven-viego",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « malzahar prodigy »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « renata guards »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-renata-guards",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « sad sax »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « lucian ez »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-lucian-ez",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « ionic spark »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -176,15 +176,7 @@
    "source": "tftacademy",
    "title": "Compo « firestarter »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-firestarter",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « jugg karthus »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-jugg-karthus",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -192,7 +184,7 @@
    "source": "tftacademy",
    "title": "Compo « samira qiyana »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-samira-qiyana",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -200,7 +192,7 @@
    "source": "tftacademy",
    "title": "Compo « gu damage »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-gu-damage",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -208,7 +200,7 @@
    "source": "tftacademy",
    "title": "Compo « kaynarina »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-kaynarina",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -216,7 +208,7 @@
    "source": "tftacademy",
    "title": "Compo « senna steel »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-senna-steel",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -224,7 +216,15 @@
    "source": "tftacademy",
    "title": "Compo « ashe reroll »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-reroll",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « jugg karthus »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-jugg-karthus",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -232,39 +232,7 @@
    "source": "tftacademy",
    "title": "Compo « lifeguard on duty renekton »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-lifeguard-on-duty-renekton",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « hes electric kennen »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « gu feng »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-gu-feng",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « axe crescendo olaf »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf",
-   "date": "2026-12-02",
-   "seen": "2026-12-02"
-  },
-  {
-   "kind": "new",
-   "source": "tftacademy",
-   "title": "Compo « bite marks elise »",
-   "url": "https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -272,7 +240,23 @@
    "source": "tftacademy",
    "title": "Compo « punch line sett »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-punch-line-sett",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « axe crescendo olaf »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « gu feng »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-gu-feng",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -280,7 +264,23 @@
    "source": "tftacademy",
    "title": "Compo « dancin n prancin lillia »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-dancin-n-prancin-lillia",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « bite marks elise »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise",
+   "date": "2026-12-03",
+   "seen": "2026-12-02"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « hes electric kennen »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   },
   {
@@ -288,7 +288,7 @@
    "source": "tftacademy",
    "title": "Compo « tibbers i cant see the stage annie »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-tibbers-i-cant-see-the-stage-annie",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "seen": "2026-12-02"
   }
  ],
