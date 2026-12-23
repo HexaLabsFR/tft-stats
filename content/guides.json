@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-11-04",
-  "set": 18,
-  "patch": "18.5c",
+  "updated": "2026-12-23",
+  "set": 19,
+  "patch": "19.2b",
   "note": "Fiches rédigées par HexaRise : résumés en français avec nos propres mots, pas des traductions. Le guide original reste la référence.",
   "sources": {
     "bunnymuffins": {
@@ -10,17 +10,35 @@
       "site": "bunnymuffins.lol",
       "url": "https://bunnymuffins.lol/guides/",
       "tierlist": "https://bunnymuffins.lol/meta/",
-      "tierlistModified": "2026-10-27"
+      "tierlistModified": "2026-12-22"
     },
     "tftacademy": {
       "name": "TFT Academy",
       "site": "tftacademy.com",
       "url": "https://tftacademy.com/tierlist/comps",
       "tierlist": "https://tftacademy.com/tierlist/comps",
-      "tierlistModified": "2026-11-03"
+      "tierlistModified": "2026-12-22"
     }
   },
   "guides": [
+    {
+      "id": "bm-set19",
+      "source": "bunnymuffins",
+      "title": "Découvrir le set 19 : Prismatic Tour",
+      "titleEn": "Set 19 Prismatic Tour Reveal",
+      "level": "debutant",
+      "topic": "Set en cours",
+      "url": "https://bunnymuffins.lol/set-19/",
+      "published": "2026-11-15",
+      "modified": "2026-11-15",
+      "summary": [
+        "Prismatic Tour, sorti le 1er décembre, a pour thème la musique : les synergies jouées changent la bande-son de la partie.",
+        "Mécanique du set : certains champions doivent être débloqués en remplissant une condition avant d'apparaître en boutique.",
+        "Des groupes connus reviennent, comme Heartsteel, K/DA, Pentakill ou True Damage ; True Damage récompense soit les victoires (face A), soit les défaites (face B).",
+        "Quelques unités très chères, comme Sona ou Rakan, servent de plafond aux meilleurs plateaux.",
+        "C'est une présentation du set plutôt qu'un guide de stratégie : certains détails ont pu changer depuis le PBE."
+      ]
+    },
     {
       "id": "bm-terms",
       "source": "bunnymuffins",
@@ -41,37 +59,38 @@
     {
       "id": "bm-items",
       "source": "bunnymuffins",
-      "title": "Guide des objets (set 18)",
-      "titleEn": "Item Guide – Set 18",
+      "title": "Guide des objets (set 19)",
+      "titleEn": "Item Guide – Set 19",
       "level": "debutant",
       "topic": "Objets",
       "url": "https://bunnymuffins.lol/items/",
       "published": "2023-11-26",
-      "modified": "2026-09-11",
+      "modified": "2026-12-17",
       "summary": [
-        "Certains objets sont indispensables sur un champion, d'autres sont interchangeables : repère lesquels avant de fabriquer.",
-        "Les objets de tank se choisissent selon la menace du lobby : contre la magie, contre les dégâts physiques, pour un tank qui se soigne ou se protège, ou qui doit aussi frapper.",
-        "Artefacts et objets radieux brillent dans les compos qui reposent sur peu d'unités. Les compos larges préfèrent les objets classiques.",
-        "Un emblème vaut surtout dans une compo verticale (beaucoup d'unités d'une même synergie) ou pour atteindre le dernier palier d'une petite synergie, de préférence sur une unité qui n'a pas déjà cette synergie.",
-        "Le set est flexible : la plupart des joueurs ont intérêt à fabriquer des objets génériques et à adapter les objets de tank."
+        "Pour chaque compo, certains objets sont indispensables et d'autres interchangeables : repère lesquels avant de fabriquer.",
+        "N'équipe un champion que s'il est 3★ ou si tu as son augment de héros : les builds de Sett, Elise, Olaf et Renekton supposent cet augment.",
+        "Les objets de tank se choisissent selon le lobby (beaucoup de magie, beaucoup de physique, beaucoup de résistances) ; les combattants au corps à corps veulent des objets de survie, et un tank qui doit lancer son sort tôt prend un objet de mana.",
+        "Artefacts et objets radieux brillent dans les compos qui reposent sur peu d'unités : avec quatre porteurs, il faut douze objets, et les objets classiques sont souvent meilleurs.",
+        "Un emblème vaut surtout dans une compo verticale, pour atteindre un gros palier comme 7 Pentakill."
       ],
       "related": "explore:items"
     },
     {
       "id": "bm-leveling",
       "source": "bunnymuffins",
-      "title": "Quand monter de niveau et quand roll (set 18)",
+      "title": "Quand monter de niveau et quand roll (set 19)",
       "titleEn": "Leveling Guide",
       "level": "intermediaire",
       "topic": "Niveaux et économie",
       "url": "https://bunnymuffins.lol/tft-leveling-guide/",
       "published": "2026-09-04",
-      "modified": "2026-09-10",
+      "modified": "2026-12-09",
       "summary": [
-        "Avant chaque niveau, quatre questions : combien d'or il me restera, est-ce que je dois monter et roll le même tour, quelles chances de boutique je vise, et est-ce que monter protège ma série.",
-        "Des tableaux par manche selon ta série (victoires, défaites, mixte) pour les compos niveau 8 ou 9, et des règles à part pour les reroll 1, 2 et 3 PO.",
-        "Reroll 1 PO : ne monte pas tant que tes unités 1 PO ne sont pas 3★. Reroll 3 PO : niveau 7 vers 3-5 avec un augment d'économie, ou à 4-1 pour stabiliser autour d'un carry 2★.",
-        "Regarde la force du lobby : si plusieurs joueurs reroll et vont exploser au même moment, garder les intérêts peut valoir mieux que monter.",
+        "Avant de monter, fais le point : l'or qu'il te restera, s'il faut aussi roll ce tour-ci, les chances de boutique que tu vises et si le niveau aide à garder ta série.",
+        "En série de victoires vers le niveau 8 ou 9 : niveau 4 en 2-1, 5 en 2-5, 6 en 3-1, 7 en 3-5 avec au moins 30 PO, 8 en 4-2 et 9 en 5-2 (5-5 si tu dois d'abord te stabiliser).",
+        "En série de défaites, on monte plus tard (6 en 3-2, 8 en 4-1) et on roll pour se stabiliser en 4-1 ; avec un très bon augment d'économie, le niveau 9 est possible dès 4-5. En série mixte, garder ses PV passe avant tout.",
+        "Reroll 1 PO : reste bas jusqu'à tes 3★ et roll jusqu'à une trentaine de PO en 3-1. Reroll 2 PO : niveau 6 en 3-2, 7 au plus tard en 4-5. Reroll 3 PO : niveau 7 en 3-5 avec un augment d'économie, sinon en 4-1, avec ton carry 2★ pour tenir.",
+        "Repère quand tes adversaires vont exploser : les reroll 1 PO en 3-1, 3-5 et 4-1, les reroll 2 PO en 3-2, 4-1 et 4-5, les niveaux 8 rapides en 4-2. Inutile de forcer un niveau pour une série que tu perdrais de toute façon.",
         "Le plan de niveaux de chaque guide HexaRise et l'onglet Boutique reprennent ces repères avec les chances du set en cours."
       ],
       "related": "explore:shop"
@@ -85,33 +104,34 @@
       "topic": "Fondamentaux",
       "url": "https://bunnymuffins.lol/fundamentals-of-tft/",
       "published": "2025-07-30",
-      "modified": "2025-11-24",
+      "modified": "2026-12-05",
       "summary": [
-        "Deux savoirs : la connaissance du patch (tier lists, sites de stats), facile à apprendre, et les fondamentaux, qui demandent de la pratique.",
-        "Choix de la ligne : l'augment de 2-1 donne souvent la direction. Économie = faible aux étapes 2-3 puis fort à l'étape 4. Objets = direction et force tôt. Synergie = direction immédiate, mais seulement si tu as déjà des unités et que personne ne la conteste.",
-        "Économie : ne monte pas niveau 4 à 2-1 sans amélioration, garde au moins 10 PO à 2-3, ne reste pas au-dessus de 50 PO à l'étape 4 et dépense pour protéger tes PV.",
-        "Scouter : les objets fabriqués par les autres trahissent leur compo. Choisis une ligne peu jouée et repère les moments où les adversaires vont devenir forts (reroll à 3-1, 3-5, 4-1 ; niveau 9 à 4-2 et 5-2).",
-        "Placement : concentrer les dégâts sur une cible, contrôler qui attaque qui, et bloquer des unités adverses quand il le faut.",
-        "Lecture du lobby : estime la place finale de chaque adversaire, protège tes PV contre les plus faibles et roll pour empêcher un joueur niveau 9 d'exploser."
-      ]
+        "Deux savoirs distincts : la connaissance du patch (tier lists, sites de stats), rapide à acquérir, et les fondamentaux, qui demandent de la pratique.",
+        "Choix de la ligne : l'augment de 2-1 donne souvent la direction. Économie = faible tôt mais fort à l'étape 4 ; objets = force et direction tout de suite ; synergie = engagement immédiat, à éviter si tu n'as aucune unité de cette synergie.",
+        "Objets : fabrique selon tes unités d'ouverture et ton plan ; les objets de tank sont les plus faciles à placer tôt. Évite de tout fabriquer sur un plateau trop faible.",
+        "Économie : suis des paliers d'or réguliers, ne monte pas niveau 4 en 2-1 sans amélioration et ne reste pas longtemps au-dessus de 50 PO.",
+        "Scouter : les objets des adversaires trahissent leur compo. Choisis une ligne peu jouée et repère les moments où chacun va devenir fort.",
+        "Placement et lecture du lobby : concentre tes dégâts, contrôle qui attaque qui, bloque des unités adverses si besoin, et estime la place finale de chacun pour savoir quand jouer tes PV."
+      ],
+      "note": "Les exemples du guide datent du set 15 : la fiche n'en garde que les principes."
     },
     {
       "id": "bm-openers",
       "source": "bunnymuffins",
-      "title": "Bien débuter une partie (set 18)",
+      "title": "Bien débuter une partie (set 19)",
       "titleEn": "Opener Guide",
       "level": "intermediaire",
       "topic": "Début de partie",
       "url": "https://bunnymuffins.lol/openers/",
       "published": "2026-09-17",
-      "modified": "2026-10-27",
+      "modified": "2026-12-22",
       "summary": [
-        "À 2-1, privilégie les augments d'objets : ce patch, le tempo compte plus que l'économie, et pouvoir fabriquer une Lance de Shojin donne une ligne fiable.",
-        "Les augments qui donnent une direction (emblèmes, artefacts) sont surtout forts à 3-2, s'ils permettent d'enchaîner les victoires.",
-        "Série de victoires si tu as un objet fort sur une unité 2★, des améliorations et un augment d'objet ou de combat ; anticipe l'objet suivant à fabriquer. Malphite Flora fatalis, Colosses, Draven et Dragon s'y prêtent bien.",
-        "Évite de perdre toutes tes manches : mieux vaut mêler quelques victoires. Si tu perds, vise au moins une série de 6 pour bien choisir au carrousel ; Malphite Primitif ou Aphelios tiennent bien jusqu'à l'étape 4.",
-        "Étape 2 : BF Glaive, Baguette trop grosse et Ceinture du géant d'abord. La Lance de Shojin est l'objet le plus polyvalent ; Plaque de la gargouille et Armure de Warmog sont les meilleurs objets de tank.",
-        "Bonnes ouvertures : Akali et Camille en 1 PO, LeBlanc, Teemo ou Caitlyn en 2 PO, Kha'Zix, Cassiopeia ou Krug en 3 PO."
+        "À 2-1, l'augment d'objet reste le choix par défaut, car le tempo prime ; un augment d'économie se joue aussi, et les augments d'unités (ligne avant, ligne arrière) orientent vers une compo précise.",
+        "La série de victoires est le plan normal après un augment d'objet. Avant de fabriquer, pense à ce que deviendra le composant restant : épée, baguette et ceinture sont les plus utiles à garder.",
+        "La série de défaites est peu fiable : ne la tente qu'avec un augment d'économie ou un moyen sûr de te stabiliser à l'étape 3 (reroll, déblocage d'un 4 PO), sans dépasser 8 défaites. Elle te donne au moins la priorité au carrousel pour viser tes meilleurs objets.",
+        "Objets les plus sûrs à fabriquer tôt : Lance de Shojin, Lame d'infini, Dernier souffle, Plaque de la gargouille, Visage spirituel, Garde-couronne et Morellonomicon. Les Larmes comptent surtout pour les carrys PA ; côté physique, presque tout se fabrique sans regret.",
+        "Bonnes ouvertures : Gnar, Olaf, Ziggs 2★ et Sett en 1 PO ; Qiyana (à garder presque toujours), Jax, Gragas, Annie, Ashe, Nasus et Lucian en 2 PO ; Swain, Viego, Evelynn avec Qiyana, Draven, Kai'Sa, Amumu, Malzahar et Braum en 3 PO.",
+        "Neeko est la pire unité pour enchaîner les victoires, et les Slayer tôt s'essoufflent dès l'étape 3."
       ],
       "related": "learn:openers"
     },
@@ -174,19 +194,19 @@
       ]
     },
     {
-      "id": "ta-set18",
+      "id": "ta-set19",
       "source": "tftacademy",
-      "title": "Découvrir le set 18 : les Esprits",
-      "titleEn": "Set 18 Info",
+      "title": "Découvrir le set 19 : Prismatic Tour",
+      "titleEn": "Set 19 Info",
       "level": "debutant",
       "topic": "Set en cours",
       "url": "https://tftacademy.com/learn/new-set",
       "published": "",
       "modified": "",
       "summary": [
-        "Le set 18 se déroule dans une forêt ancienne peuplée de créatures magiques et de grandes bêtes.",
-        "Mécanique du set : des Esprits apparaissent dans la boutique comme objets à usage unique, dans l'esprit des Charmes d'un set précédent.",
-        "Ils apportent un bonus de combat, de l'or, de l'expérience ou un pari risqué. On peut en acheter un par manche, et les plus puissants arrivent plus tard dans la partie."
+        "Le set 19 part en tournée mondiale sur le thème de la musique, avec des groupes et des artistes solo qui se combinent en de nombreux remix.",
+        "Les synergies mélangent des groupes et genres musicaux (K/DA, Pentakill, Heartsteel, True Damage, Hyperpop…) et des rôles de combat ; chaque champion en porte plusieurs.",
+        "La page sert de référence : coût, synergies et sort de chaque champion, à vérifier avant de planifier une compo."
       ]
     }
   ],
@@ -290,1551 +310,1944 @@
   ],
   "comps": [
     {
-      "id": "draven-9",
-      "name": "Draven niveau 9",
+      "id": "samira-qiyana",
+      "name": "Renegade · Qiyana et Evelynn reroll",
       "carries": [
-        "Draven"
+        "Qiyana",
+        "Evelynn"
       ],
       "units": [
-        "Draven",
-        "Maokai",
-        "Taric",
+        "Qiyana",
+        "Evelynn",
+        "Gragas",
         "Kennen",
-        "Gnar",
-        "Ezreal"
+        "Ekko",
+        "K'Sante",
+        "Aurora",
+        "Graves",
+        "Pyke"
       ],
       "bm": {
         "tier": "S",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#draven",
+        "style": "Reroll 2 PO",
+        "url": "https://bunnymuffins.lol/meta/#qiyana-evelynn-reroll",
         "tips": [
-          "Draven a besoin de la Lame enragée de Guinsoo, et il faut atteindre le niveau 9 vers 5-2.",
-          "Prends Maokai tôt : il devient plus fort à mesure que la partie avance."
+          "À prendre avec une Qiyana dès 2-1 et un objet à lui donner aussitôt ; trois unités K/DA ou Renegade différentes débloquent Evelynn, la vraie condition de victoire.",
+          "Niveau 6 en 3-2, roll lentement pour Qiyana et Gragas 3★, puis niveau 7 pour Evelynn 3★. Qiyana et Gragas dans un coin, Evelynn juste derrière, et laisse un couloir au centre pour que Qiyana atteigne la ligne arrière."
         ]
       },
       "ta": {
-        "title": "Draven Ezreal 9",
+        "title": "Renegade Qiyana Reroll",
         "tier": "S",
         "trend": "hausse",
-        "style": "Niveau 9 rapide",
-        "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-elderwood-executioners-copy",
-        "early": [
-          "Rek'Sai",
-          "Alistar",
-          "Warwick",
-          "Rengar"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Last Whisper",
-          "Kraken's Fury",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "À tenter seulement après une série de victoires en début de partie, avec une bonne réserve d'or.",
-          "Étape 2 : objets sur Draven et série de victoires. Étape 4 : tu peux perdre quelques manches pour économiser, puis niveau 9 en fin d'étape et cherche Draven, Maokai et Ivern."
-        ]
-      }
-    },
-    {
-      "id": "jungle-roncier",
-      "name": "Jungle · Roncier",
-      "carries": [
-        "Brambleback"
-      ],
-      "units": [
-        "Brambleback",
-        "Krug",
-        "Sentinel",
-        "Camille",
-        "Akali",
-        "Elder Dragon"
-      ],
-      "bm": {
-        "tier": "S",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#riftbeast-brambleback",
-        "tips": [
-          "Plateau simple : c'est la qualité des objets qui fait la différence.",
-          "Roncier a besoin de la Lame enragée de Guinsoo et du Manteau de la nuit."
-        ]
-      },
-      "ta": {
-        "title": "Tempo Riftbeast",
-        "tier": "A",
-        "trend": "baisse",
-        "style": "Niveau 9 rapide",
+        "style": "Reroll 2 PO",
         "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-tempo-riftbeast",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-samira-qiyana",
         "early": [
-          "Pebbles",
-          "Yorick",
-          "Scuttlecrab",
-          "Murkwolf"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Edge of Night",
-          "Giant's Belt",
-          "Sparring Gloves"
-        ],
-        "tips": [
-          "Place Roncier du côté le plus faible de l'adversaire pour qu'il enchaîne ses sauts.",
-          "Active 7 Jungle vers 3-5 grâce aux boutiques Jungle gratuites, niveau 8 à l'étape 4, et joue le Dragon ancestral dès que tu le trouves."
-        ]
-      }
-    },
-    {
-      "id": "adaptateur-reroll",
-      "name": "Adaptateur reroll · Maître Yi",
-      "carries": [
-        "Master Yi",
-        "Kog'Maw"
-      ],
-      "units": [
-        "Master Yi",
-        "Rengar",
-        "Kog'Maw",
-        "Vi",
-        "Krug"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Reroll 3 PO",
-        "url": "https://bunnymuffins.lol/meta/#adaptor-reroll",
-        "tips": [
-          "Maître Yi 3★ est indispensable.",
-          "Les artefacts la font monter d'un cran ; le bonus Primitif de soin est en général le meilleur choix."
-        ]
-      },
-      "ta": {
-        "title": "Adaptor Reroll",
-        "tier": "A",
-        "trend": "hausse",
-        "style": "Reroll 3 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-adaptor-reroll",
-        "early": [
-          "Karma",
-          "Yorick",
-          "Gromp",
-          "Master Yi"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Edge of Night",
-          "Chain Vest",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "Un emblème Bagarreur ou un augment d'artefact la renforce d'environ un tier.",
-          "Étape 4 : niveau 7, roll pour Maître Yi 2★, Kog'Maw 2★ et un tank Colosse, puis roll lentement pour un 3★. Vi 3★ est meilleure que Krug 3★ mais plus disputée."
-        ]
-      }
-    },
-    {
-      "id": "aphelios-nidalee",
-      "name": "Aphelios et Nidalee",
-      "carries": [
-        "Aphelios",
-        "Nidalee"
-      ],
-      "units": [
-        "Aphelios",
-        "Nidalee",
-        "Brambleback",
-        "Sentinel",
-        "Amumu"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#aphelios",
-        "tips": [
-          "Bon plan de secours quand Draven n'est pas jouable.",
-          "Nidalee a besoin de la Lance de Shojin ; Sentinelle est souvent disputée, adapte ta ligne avant."
-        ]
-      },
-      "ta": {
-        "title": "Aphelios Nidalee",
-        "tier": "B",
-        "trend": "baisse",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-aphelios-nidalee",
-        "early": [
-          "Akali",
-          "Camille",
-          "Leona",
-          "Shen"
-        ],
-        "items": [
-          "B.F. Sword",
-          "Sparring Gloves",
-          "Chain Vest",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "Place Nidalee du côté faible pour un premier kill rapide.",
-          "Tank principal : Amumu ou Sentinelle, garde celui que tu améliores en premier. Ne monte 9 qu'une fois la plupart des 4 PO améliorés."
-        ]
-      }
-    },
-    {
-      "id": "khazix-reroll",
-      "name": "Kha'Zix reroll",
-      "carries": [
-        "Kha'Zix",
-        "Diana"
-      ],
-      "units": [
-        "Kha'Zix",
-        "Hecarim",
-        "Diana",
-        "Ezreal"
-      ],
-      "bm": {
-        "tier": "S",
-        "style": "Reroll 3 PO",
-        "url": "https://bunnymuffins.lol/meta/#kha-zix",
-        "tips": [
-          "Ordre des traits à viser : Ravageur, puis Exécuteur, Tisse-sort et Tir rapide.",
-          "Place Hecarim à côté de Kha'Zix pour le protéger."
-        ]
-      },
-      "ta": {
-        "title": "Lunarwood Kha'Zix",
-        "tier": "C",
-        "trend": "baisse",
-        "style": "Reroll 3 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-lunarwood-khazix",
-        "early": [
-          "Ornn",
-          "Alistar",
-          "LeBlanc",
-          "Kha'Zix"
+          "Kennen",
+          "Qiyana",
+          "Ekko",
+          "Evelynn"
         ],
         "items": [
           "Hand of Justice",
-          "Needlessly Large Rod",
-          "Tear of the Goddess",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "Équipe Kha'Zix tôt pour accélérer ses éliminations.",
-          "Avec des paires au niveau 6, roll un peu ; sinon économise jusqu'au niveau 7, puis roll lentement pour les 3★. Les objets de PA en trop vont sur Diana."
-        ]
-      }
-    },
-    {
-      "id": "ahri-morgana",
-      "name": "Incantateur · Ahri et Morgana",
-      "carries": [
-        "Ahri",
-        "Morgana"
-      ],
-      "units": [
-        "Ahri",
-        "Morgana",
-        "Sentinel",
-        "Sett"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#morg-ahri",
-        "tips": [
-          "Avec l'emblème Incantateur, elle devient de niveau S.",
-          "Morgana a besoin du Bâton du vide et du Morellonomicon."
-        ]
-      }
-    },
-    {
-      "id": "yunara-solaire",
-      "name": "Solaire · Yunara reroll",
-      "carries": [
-        "Yunara",
-        "Karma"
-      ],
-      "units": [
-        "Yunara",
-        "LeBlanc",
-        "Karma",
-        "Sejuani"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Reroll 2 PO",
-        "url": "https://bunnymuffins.lol/meta/#yunara",
-        "tips": [
-          "Demande des augments d'économie et des 3★.",
-          "Les Esprits de Fleur spirituelle aident à financer les rolls."
-        ]
-      },
-      "ta": {
-        "title": "Solar Blossom",
-        "tier": "A",
-        "trend": "baisse",
-        "style": "Reroll 2 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-solara-yunara",
-        "early": [
-          "Karma",
-          "Yorick",
-          "LeBlanc",
-          "Yunara"
-        ],
-        "items": [
-          "Jeweled Gauntlet",
-          "Gargoyle Stoneplate",
-          "Tear of the Goddess",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "Monte Karma 3★ tôt avec Fleur spirituelle et LeBlanc, puis ajoute 3 Solaire.",
-          "Ordre des 3★ : Karma, Sejuani, Yorick, puis LeBlanc ou Yunara. À l'étape 3, cherche un Esprit d'or ou d'XP à chaque roll."
-        ]
-      }
-    },
-    {
-      "id": "sylvestre-executeurs",
-      "name": "Sylvestre · Exécuteurs",
-      "carries": [
-        "Ezreal",
-        "Soraka"
-      ],
-      "units": [
-        "Ezreal",
-        "Soraka",
-        "Kennen",
-        "Gnar",
-        "Lux"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#elder-exec",
-        "tips": [
-          "Surtout jouée avec des emblèmes ; Lux Sylvestre la rend très forte.",
-          "Vise le niveau 9 et termine ton plateau avec Kennen ou Gnar."
-        ]
-      },
-      "ta": {
-        "title": "Elderwood Executioners",
-        "tier": "A",
-        "trend": "hausse",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-elderwood-executioners",
-        "early": [
-          "Ornn",
-          "Xayah",
-          "Shen",
-          "LeBlanc"
-        ],
-        "items": [
-          "Spear of Shojin",
-          "B.F. Sword",
           "Sparring Gloves",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "L'emblème Sylvestre est le cœur de la compo, et 3 Exécuteurs donnent un gros palier.",
-          "Étape 4 : niveau 8, cherche Ezreal et Soraka avec 7 Sylvestre, sans descendre à 0 PO pour pouvoir monter 9. Attention, LeBlanc copie des unités de ton plateau."
-        ]
-      }
-    },
-    {
-      "id": "cassiopeia-reroll",
-      "name": "Défenseur · Cassiopeia reroll",
-      "carries": [
-        "Cassiopeia",
-        "Fiddlesticks"
-      ],
-      "units": [
-        "Cassiopeia",
-        "Rammus",
-        "Fiddlesticks",
-        "Elise"
-      ],
-      "bm": {
-        "tier": "A",
-        "style": "Reroll 3 PO",
-        "url": "https://bunnymuffins.lol/meta/#cassiopeia-reroll",
-        "tips": [
-          "Cassiopeia veut la Pistolame Hextech et la Coiffe de Rabadon ou le Bâton de l'archange.",
-          "Place Fiddlesticks sur l'extérieur, Rammus à côté de lui."
-        ]
-      },
-      "ta": {
-        "title": "Defender Cassio",
-        "tier": "B",
-        "trend": "",
-        "style": "Reroll 3 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-defender-cassio",
-        "early": [
-          "Karma",
-          "Leona",
-          "Ornn",
-          "LeBlanc"
-        ],
-        "items": [
-          "Spear of Shojin",
-          "Hextech Gunblade",
-          "Chain Vest",
-          "Needlessly Large Rod"
-        ],
-        "tips": [
-          "Joue toujours 6 Défenseurs ; au niveau 8, ajoute n'importe quel carry PA à 4 ou 5 PO.",
-          "Étape 4 : roll au niveau 7 pour Cassiopeia et Fiddlesticks 2★, puis roll lentement au-dessus de 50 PO pour les 3★."
-        ]
-      }
-    },
-    {
-      "id": "azir-rammus",
-      "name": "Azir et Rammus reroll",
-      "carries": [
-        "Azir"
-      ],
-      "units": [
-        "Azir",
-        "Rammus",
-        "Teemo",
-        "Zyra",
-        "Veigar"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Reroll 3 PO",
-        "url": "https://bunnymuffins.lol/meta/#azir",
-        "tips": [
-          "Il faut au moins 3 Baguettes trop grosses.",
-          "Couronne de la reine sur Rammus, et sacrifie d'abord Teemo 3★ à Ronce-obscure."
-        ]
-      },
-      "ta": {
-        "title": "Azir Rammus",
-        "tier": "B",
-        "trend": "baisse",
-        "style": "Reroll 3 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-azir-rammus",
-        "early": [
-          "Karma",
-          "Yorick",
-          "Yunara",
-          "Azir"
-        ],
-        "items": [
-          "Gargoyle Stoneplate",
-          "Needlessly Large Rod",
-          "Recurve Bow",
-          "B.F. Sword"
-        ],
-        "tips": [
-          "Prends des augments d'objets tôt et des baguettes au carrousel.",
-          "Étape 4 : Azir et Rammus 2★ à 4-1, puis roll lentement au-dessus de 50 PO pour les 3★."
-        ]
-      }
-    },
-    {
-      "id": "jungle-reroll",
-      "name": "Jungle reroll · Krug",
-      "carries": [
-        "Krug",
-        "Cinderling",
-        "Pebbles"
-      ],
-      "units": [
-        "Pebbles",
-        "Cinderling",
-        "Krug"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Reroll 3 PO",
-        "url": "https://bunnymuffins.lol/meta/#riftbeast-reroll",
-        "tips": [
-          "Il faut des copies de Caillou ou de Rougelin et 5 Jungle tôt.",
-          "Krug 3★ est la clé."
-        ]
-      },
-      "ta": {
-        "title": "Riftbeast Reroll",
-        "tier": "B",
-        "trend": "baisse",
-        "style": "Reroll 1 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-riftbeast-reroll",
-        "early": [
-          "Cinderling",
-          "Pebbles",
-          "Yorick",
-          "Scuttlecrab"
-        ],
-        "items": [
-          "Last Whisper",
           "B.F. Sword",
-          "Tear of the Goddess",
-          "Giant's Belt"
+          "Chain Vest"
         ],
         "tips": [
-          "Utilise les boutiques Jungle pour tes 3★ et vise vite le niveau 7 pour 7 Jungle.",
-          "Étape 3 : économise et monte 7 vers 3-5, ou à 4-1 si tu manques d'or ; niveau 8 une fois les 3★ trouvés."
+          "Evelynn se débloque dès les monstres de l'étape 1. Avec des objets et des améliorations tôt, joue la face A True Damage en série de victoires ; sinon, face B en série de défaites.",
+          "Étape 3 : niveau 6 pour les 2★, puis roll lentement au-dessus de 50 PO. Étape 4 : encaisse une grosse récompense True Damage (400 ou plus), finis le 3★ et ajoute des Renegade."
         ]
       }
     },
     {
-      "id": "veigar-reroll",
-      "name": "Veigar reroll",
-      "carries": [
-        "Veigar",
-        "Ornn"
-      ],
-      "units": [
-        "Veigar",
-        "LeBlanc",
-        "Ornn",
-        "Alistar"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Reroll 1 PO",
-        "url": "https://bunnymuffins.lol/meta/#veigar-reroll",
-        "tips": [
-          "Ne monte pas de niveau avant d'avoir tes 3★ à 1 PO.",
-          "Elle devient vraiment forte avec l'augment Flore vorace."
-        ]
-      },
-      "ta": {
-        "title": "Elderwood Veigar",
-        "tier": "B",
-        "trend": "baisse",
-        "style": "Reroll 1 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-veigar-consuming-flora-copy",
-        "early": [
-          "Kobuko",
-          "Rek'Sai",
-          "Veigar",
-          "Teemo"
-        ],
-        "items": [
-          "Blue Buff",
-          "Jeweled Gauntlet",
-          "Gargoyle Stoneplate",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "Commence avec beaucoup de copies d'Ornn et de Veigar.",
-          "Étape 3 : avec 7 copies ou plus, continue de roll ; avec 3-4 copies, roll lentement au-dessus de 50 PO. Ensuite, roll au niveau 6 pour LeBlanc et Alistar 3★."
-        ]
-      }
-    },
-    {
-      "id": "veigar-mages-sombres",
-      "name": "Veigar reroll · Ronce-obscure",
-      "carries": [
-        "Veigar"
-      ],
-      "units": [
-        "Veigar",
-        "Kobuko",
-        "Rek'Sai",
-        "Teemo",
-        "Fiddlesticks",
-        "Rammus",
-        "Sett",
-        "Gnar"
-      ],
-      "ta": {
-        "title": "Sprykin Veigar",
-        "tier": "C",
-        "trend": "",
-        "style": "Reroll 1 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-dark-mages",
-        "early": [
-          "Kobuko",
-          "Rek'Sai",
-          "Veigar",
-          "Teemo"
-        ],
-        "items": [
-          "Blue Buff",
-          "Jeweled Gauntlet",
-          "Hextech Gunblade",
-          "Gargoyle Stoneplate"
-        ],
-        "tips": [
-          "Ne la tente que si tu trouves des améliorations tôt : Veigar doit cumuler ses bonus dès l'étape 2, avec ses objets en priorité.",
-          "Étape 3 : avec 7 copies ou plus, roll jusqu'au 3★ ; avec 3 ou 4, roll lentement au-dessus de 50 PO. Une fois Veigar 3★, monte de niveau pour compléter Ronce-obscure et les Bagarreurs."
-        ]
-      }
-    },
-    {
-      "id": "caitlyn-reroll",
-      "name": "Caitlyn reroll",
-      "carries": [
-        "Caitlyn"
-      ],
-      "units": [
-        "Caitlyn",
-        "Scuttlecrab",
-        "Sejuani",
-        "Rakan",
-        "Sivir"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Reroll 2 PO",
-        "url": "https://bunnymuffins.lol/meta/#caitlyn-reroll",
-        "tips": [
-          "Il faut plusieurs Arcs courbes.",
-          "Monte niveau 9 pour Ashe si tu peux."
-        ]
-      },
-      "ta": {
-        "title": "Juggernaut Caitlyn Reroll",
-        "tier": "B",
-        "trend": "hausse",
-        "style": "Reroll 2 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-caitlyn-hunters",
-        "early": [
-          "Rakan",
-          "Yorick",
-          "Caitlyn",
-          "Tristana"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Kraken's Fury",
-          "Recurve Bow",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "Étape 3 : niveau 6, roll pour 4 Colosses et 2 Chasseurs, puis roll lentement au-dessus de 50 PO pour les 3★.",
-          "Finis tes 3★ vers le milieu de l'étape 4, puis monte pour plus de Chasseurs."
-        ]
-      }
-    },
-    {
-      "id": "akali-solaire",
-      "name": "Solaire · Akali reroll",
-      "carries": [
-        "Akali",
-        "Camille"
-      ],
-      "units": [
-        "Akali",
-        "Camille",
-        "Ornn",
-        "Varus"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Reroll 1 PO",
-        "url": "https://bunnymuffins.lol/meta/#solar-akali",
-        "tips": [
-          "À jouer avec un bon augment de reroll ou d'artefact.",
-          "L'artefact Fléau de liche est un très bon choix sur Akali."
-        ]
-      },
-      "ta": {
-        "title": "Solar Melee",
-        "tier": "B",
-        "trend": "",
-        "style": "Reroll 1 PO",
-        "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-solar-melee",
-        "early": [
-          "Akali",
-          "Camille",
-          "Leona",
-          "Ornn"
-        ],
-        "items": [
-          "Infinity Edge",
-          "Gargoyle Stoneplate",
-          "Sparring Gloves",
-          "B.F. Sword"
-        ],
-        "tips": [
-          "À 3-1, roll jusqu'à 30 PO au niveau 4 pour les copies à 1 PO, puis roll lentement au niveau 5 jusqu'à cinq 3★.",
-          "Garde une bonne économie à l'étape 4 : il faut le niveau 7 pour activer Solaire."
-        ]
-      }
-    },
-    {
-      "id": "dragon-9",
-      "name": "Dragon ancestral niveau 9",
-      "carries": [
-        "Elder Dragon"
-      ],
-      "units": [
-        "Elder Dragon",
-        "Draven",
-        "Maokai",
-        "Sentinel"
-      ],
-      "bm": {
-        "tier": "B",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#dragon",
-        "tips": [
-          "Très aléatoire : le Dragon ancestral 2★ gagne des parties, mais il faut atteindre le niveau 9."
-        ]
-      }
-    },
-    {
-      "id": "kayle-reroll",
-      "name": "Kayle reroll",
+      "id": "jazz-kayle",
+      "name": "Jazz · Kayle",
       "carries": [
         "Kayle"
       ],
       "units": [
         "Kayle",
-        "Xayah",
-        "Ornn",
-        "Rakan",
-        "Sejuani",
-        "Leona"
+        "Yorick",
+        "Mel",
+        "Smeech",
+        "Locke",
+        "Swain",
+        "Galio",
+        "Bard",
+        "Olaf",
+        "Rakan"
       ],
       "bm": {
-        "tier": "B",
-        "style": "Reroll 1 PO",
-        "url": "https://bunnymuffins.lol/meta/#kayle-reroll",
+        "tier": "S",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#jazz-kayle",
         "tips": [
-          "Vise cinq 3★ ; l'augment Couronne maudite la rend bien plus forte.",
-          "Si ton banc est plein, vends Sejuani en premier."
+          "Plateau Jazz fixe qui demande beaucoup d'objets : ouvre avec des Swiftstriker ou des Pentakill, dont quatre différents débloquent Kayle.",
+          "Kayle prend une Lame enragée de Guinsoo ou un Buff rouge plus des objets de dégâts ; Yorick tient la ligne avant, Mel porte les objets d'utilité PA. L'augment Death by a Thousand Cuts est le meilleur choix."
         ]
       },
       "ta": {
-        "title": "Eclipse Kayle",
-        "tier": "C",
+        "title": "Swiftstriker Kayle",
+        "tier": "A",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-jazz-pentakill",
+        "early": [
+          "Kobuko",
+          "Zoe",
+          "Ziggs",
+          "Renekton"
+        ],
+        "items": [
+          "Red Buff",
+          "Jeweled Gauntlet",
+          "Needlessly Large Rod",
+          "Chain Vest"
+        ],
+        "tips": [
+          "Ouverture PA en série de victoires : il faut beaucoup d'or et de tempo, équipe Kayle sans attendre et débloque-la tôt si tu es en avance.",
+          "Étape 4 : niveau 8 pour Kayle 2★ et une ligne avant améliorée, puis niveau 9 pour Smeech (une unité Heartsteel suffit à le débloquer) ou davantage de Swiftstriker."
+        ]
+      }
+    },
+    {
+      "id": "jax-bodyguard",
+      "name": "Bodyguard · Jax et Seraphine reroll",
+      "carries": [
+        "Jax",
+        "Seraphine"
+      ],
+      "units": [
+        "Jax",
+        "Seraphine",
+        "Nasus",
+        "Lillia",
+        "Kennen",
+        "K'Sante",
+        "Leona",
+        "Vi",
+        "Renata Glasc",
+        "Zeri"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Reroll 2 PO",
+        "url": "https://bunnymuffins.lol/meta/#bodyguard-reroll",
+        "tips": [
+          "Seraphine porte la compo, mais son bonus demande quatre unités 3★ : Kennen est souvent la plus facile à finir.",
+          "Dépend beaucoup des objets : Lance de Shojin et Force de la nature sur Jax, Morellonomicon et Bâton du vide sur Seraphine. Ne pousse pas les niveaux tant que Jax n'est pas terminé ; un emblème Bodyguard ou un artefact simplifie tout."
+        ]
+      },
+      "ta": {
+        "title": "Bodyguard Jax EDM Reroll",
+        "tier": "A",
         "trend": "baisse",
         "style": "Reroll 2 PO",
         "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-eclipse-kayle",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-jaxdd",
         "early": [
-          "Leona",
-          "Varus",
-          "Shen",
-          "Kayle"
+          "Kennen",
+          "Yunara",
+          "Annie",
+          "Jax"
+        ],
+        "items": [
+          "Spear of Shojin",
+          "Titan's Resolve",
+          "Bloodthirster",
+          "Giant's Belt"
+        ],
+        "tips": [
+          "À jouer avec de bons objets pour Jax ou un augment d'économie ; roll quatre fois avant le carrousel de l'étape 2 pour débloquer Seraphine.",
+          "Étape 3 : niveau 6 pour les 2★, puis roll lentement au-dessus de 50 PO ; si Lillia ou Kennen 3★ tarde, renonce à Seraphine et monte vite 6 Bodyguard, avec Vi puis Zeri pour finir."
+        ]
+      }
+    },
+    {
+      "id": "draven-kaisa",
+      "name": "Trickshot · Draven et Kai'Sa reroll",
+      "carries": [
+        "Draven",
+        "Kai'Sa"
+      ],
+      "units": [
+        "Draven",
+        "Kai'Sa",
+        "Braum",
+        "Twisted Fate",
+        "Vayne",
+        "Gnar",
+        "Olaf",
+        "Swain",
+        "Illaoi"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Reroll 3 PO",
+        "url": "https://bunnymuffins.lol/meta/#kaisa-draven-reroll",
+        "tips": [
+          "À jouer avec un Draven trouvé tôt et beaucoup d'objets ; un emblème Illbeats ou une Hydre titanesque sur Kai'Sa la rend bien plus fiable.",
+          "Objets à l'impact sur Kai'Sa, objets de dégâts purs ou de mana sur Draven, objets de tank sur Braum, qui aime être entouré d'ennemis. L'augment Sword Overflow est le meilleur choix."
+        ]
+      },
+      "ta": {
+        "title": "Trickshot K/DA Draven Kai'Sa Reroll",
+        "tier": "A",
+        "trend": "hausse",
+        "style": "Reroll 3 PO",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-draven-kaisa",
+        "early": [
+          "Gnar",
+          "Taric",
+          "Olaf",
+          "Draven"
+        ],
+        "items": [
+          "Infinity Edge",
+          "Spear of Shojin",
+          "B.F. Sword",
+          "Tear of the Goddess"
+        ],
+        "tips": [
+          "Équipe d'abord Draven et un tank, puis Kai'Sa. La ligne avant est libre, sauf Braum ; Twisted Fate apporte l'anti-soin, sinon fabrique-le.",
+          "Draven, Kai'Sa et un tank 2★ en 4-1, puis économie et roll lentement pour les 3★ ; monte ensuite pour les Trickshot à 4 PO."
+        ]
+      }
+    },
+    {
+      "id": "locke-aurora",
+      "name": "Locke et Aurora",
+      "carries": [
+        "Aurora",
+        "Locke"
+      ],
+      "units": [
+        "Aurora",
+        "Locke",
+        "Mel",
+        "Alistar",
+        "Pyke",
+        "Bard",
+        "Galio",
+        "Swain"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#aurora-locke",
+        "tips": [
+          "Il faut au moins deux Larmes ; Lance de Shojin sur Aurora, Serment du protecteur sur Alistar.",
+          "Déplace Alistar et Locke ensemble et place Aurora dans le coin arrière opposé ; Pyke est indispensable dans la version à 5 Renegade."
+        ]
+      },
+      "ta": {
+        "title": "Locke Aurora",
+        "tier": "A",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-backstage-access",
+        "early": [
+          "Taric",
+          "Zoe",
+          "Annie",
+          "Renekton"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Spear of Shojin",
+          "Protector's Vow",
+          "Void Staff"
+        ],
+        "tips": [
+          "Objets dans cet ordre : Aurora, puis le tank, puis l'utilité de Mel ; Locke prend ce qui reste.",
+          "Économise à l'étape 3 pour débloquer Pyke avant ton roll au niveau 8 ; place Aurora et Pyke pour plonger ensemble sur le carry adverse."
+        ]
+      }
+    },
+    {
+      "id": "trickshot-vayne",
+      "name": "Trickshot · Vayne",
+      "carries": [
+        "Vayne"
+      ],
+      "units": [
+        "Vayne",
+        "Pyke",
+        "Twisted Fate",
+        "Gnar",
+        "Graves",
+        "Olaf",
+        "Taric",
+        "Zac",
+        "Yorick"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#4-trickshot-vayne",
+        "tips": [
+          "À jouer en tête du lobby avec des objets physiques déjà prêts : n'y bascule pas après une série de défaites.",
+          "Garde Olaf et Taric tôt, débloque Vayne au niveau 7, puis Pyke (85 PO ou plus en fin de combat). L'augment Royalties est le meilleur choix : dans ce cas, ne monte pas 8 avant d'avoir Pyke."
+        ]
+      },
+      "ta": {
+        "title": "Juggernaut Vayne Graves",
+        "tier": "A",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-vayne-graves",
+        "early": [
+          "Olaf",
+          "Taric",
+          "Gnar",
+          "Karthus"
         ],
         "items": [
           "Guinsoo's Rageblade",
+          "Kraken's Fury",
+          "B.F. Sword",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Ouvre autour de Gnar et des Colosses avec des objets physiques et de tank génériques ; si tu es en avance, niveau 7 tôt pour débloquer Vayne.",
+          "Étape 4 : cherche Vayne 2★ et 4 Trickshot, puis monte 9 une fois les porteurs d'objets améliorés. Le plafond est modeste : vise surtout un bon classement."
+        ]
+      }
+    },
+    {
+      "id": "ahri-yuumi",
+      "name": "Jazz · Ahri et Yuumi",
+      "carries": [
+        "Ahri",
+        "Yuumi"
+      ],
+      "units": [
+        "Ahri",
+        "Yuumi",
+        "Garen",
+        "Illaoi",
+        "Lucian",
+        "Galio",
+        "K'Sante",
+        "Leona",
+        "Smeech"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#ahri-yuumi",
+        "tips": [
+          "Plateau Jazz fixe qui demande deux jeux d'objets PA : Ahri d'abord, Yuumi ensuite avec l'utilité ou le reste.",
+          "Garen tanke avec des objets de bouclier ; sans eux, Leona prend sa place. Pense à l'anti-soin et à la réduction de résistances."
+        ]
+      },
+      "ta": {
+        "title": "K/DA Ahri Yuumi",
+        "tier": "A",
+        "trend": "hausse",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-ahri-yuumi",
+        "early": [
+          "Taric",
+          "Zoe",
+          "Renekton",
+          "Annie"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Gargoyle Stoneplate",
+          "Tear of the Goddess",
+          "Recurve Bow"
+        ],
+        "tips": [
+          "Ouvre avec une unité PA améliorée et équipe Ahri ou Mel ; garde Illaoi et Lucian 1★, ajoute les Arcanists et la ligne avant en montant de niveau.",
+          "Étape 4 : niveau 8 pour Ahri, Yuumi et un tank 2★, puis niveau 9 pour Smeech ; s'il manque d'objets, remplace-le par Dr. Mundo, Nidalee ou Rakan."
+        ]
+      }
+    },
+    {
+      "id": "alune-ap-flex",
+      "name": "Alune PA flexible",
+      "carries": [
+        "Alune",
+        "Ahri"
+      ],
+      "units": [
+        "Alune",
+        "Ahri",
+        "Malzahar",
+        "Leona",
+        "Garen",
+        "Yone",
+        "Viego",
+        "K'Sante",
+        "Dr. Mundo"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#alune-ap-flex",
+        "tips": [
+          "Ligne souple : Alune porte les objets de mana et de PA, la ligne avant s'adapte (Leona ou Garen, Ahri ou Yone).",
+          "Pas de Bâton du vide ni d'Étincelle ionique sur Malzahar : il réduit déjà la résistance magique adverse."
+        ]
+      }
+    },
+    {
+      "id": "ashe-lulu",
+      "name": "Ashe et Lulu reroll",
+      "carries": [
+        "Ashe",
+        "Lulu"
+      ],
+      "units": [
+        "Ashe",
+        "Lulu",
+        "Ziggs",
+        "Annie",
+        "Taric",
+        "Syndra",
+        "Braum",
+        "Zac"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Reroll 2 PO",
+        "url": "https://bunnymuffins.lol/meta/#ashe-lulu",
+        "tips": [
+          "Commence par Ziggs 2★ équipé pour débloquer Kobuko, puis Lulu et Ashe ; attends d'être prêt à jouer niveau 8 avant de débloquer Zac.",
+          "Au moins un objet de mana sur Lulu, idéalement deux ; Ashe prend Dernier souffle et Lame d'infini, Annie tanke."
+        ]
+      },
+      "ta": {
+        "title": "Lulu Ashe Reroll",
+        "tier": "A",
+        "trend": "baisse",
+        "style": "Reroll 2 PO",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-ashe-lulu",
+        "early": [
+          "Annie",
+          "Ashe",
+          "Lulu",
+          "Ziggs"
+        ],
+        "items": [
+          "Gargoyle Stoneplate",
+          "Last Whisper",
+          "B.F. Sword",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "À jouer avec Ziggs 2★ et des objets de tank pour Annie. Ashe veut des dégâts et du critique, pas de vitesse d'attaque ; Lulu prend tous les objets de mana.",
+          "Étape 3 : niveau 6 pour les 2★, puis roll lentement au-dessus de 50 PO. Une fois les 3★ finis, monte pour plus de Colosses, avec trois objets sur Ashe, Annie et Lulu."
+        ]
+      }
+    },
+    {
+      "id": "jazz-jinx",
+      "name": "Jazz · Jinx, Yuumi et Mel",
+      "carries": [
+        "Jinx",
+        "Yuumi",
+        "Mel"
+      ],
+      "units": [
+        "Jinx",
+        "Yuumi",
+        "Mel",
+        "Shyvana",
+        "Braum",
+        "Galio",
+        "Annie",
+        "Lucian",
+        "Smeech"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#jazz-jinx",
+        "tips": [
+          "Plateau fixe : Lame enragée de Guinsoo et Lame d'infini sur Jinx.",
+          "L'augment Bodyguard Training est le meilleur choix pour cette ligne."
+        ]
+      },
+      "ta": {
+        "title": "Jazz Jinx Yuumi Mel",
+        "tier": "B",
+        "trend": "hausse",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spazz",
+        "early": [
+          "Annie",
+          "Zoe",
+          "Taric",
+          "Renekton"
+        ],
+        "items": [
+          "Blue Buff",
           "Gargoyle Stoneplate",
           "Needlessly Large Rod",
           "Sparring Gloves"
         ],
         "tips": [
-          "Roll au niveau 5 pour les 3★ à 1 PO, puis monte et roll au niveau 6.",
-          "Ordre des 3★ : Kayle, Sejuani, Leona, puis Shen ou Varus ; ensuite monte pour les Lunaires et Éclipse."
+          "Ouverture PA améliorée et série de victoires ; à part le Buff bleu, ne t'enferme pas trop tôt dans des objets précis.",
+          "Étape 4 : niveau 8 pour Jinx 2★ et une ligne avant améliorée ; décide qui de Yuumi ou de Mel améliorer d'abord. Les objets restants vont sur Smeech."
         ]
       }
     },
     {
-      "id": "colosses",
-      "name": "Colosses · Zyra",
+      "id": "zeri-fast-9",
+      "name": "Jazz · Zeri niveau 9",
       "carries": [
-        "Zyra",
-        "Sivir",
-        "Ashe"
+        "Zeri"
       ],
       "units": [
-        "Zyra",
-        "Sivir",
-        "Ashe",
-        "Alune",
-        "Kennen"
+        "Zeri",
+        "Dr. Mundo",
+        "Vladimir",
+        "Smeech",
+        "Vi",
+        "Nunu & Willump",
+        "Leona",
+        "Galio",
+        "Jax",
+        "Bard"
       ],
       "bm": {
-        "tier": "B",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#juggernaut",
+        "tier": "A",
+        "style": "Niveau 9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#zeri-fast-9",
         "tips": [
-          "Repose sur un bon début de partie Colosse ; monte vite au niveau 9.",
-          "Choisis ta ligne arrière selon les objets que tu as fabriqués."
+          "Ligne de série de victoires : il faut des objets presque idéaux pour Zeri, et Zeri 2★ pour être stable.",
+          "Objets de critique et de mana sur Zeri, avec Dernier souffle pour percer les tanks ; un augment qui accélère les niveaux est le meilleur choix."
         ]
       },
       "ta": {
-        "title": "Juggernaut Zyra",
+        "title": "EDM Zeri Vi Jazz",
         "tier": "B",
-        "trend": "",
-        "style": "Niveau 8 rapide",
+        "trend": "baisse",
+        "style": "Niveau 9 rapide",
         "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-6-juggernaut-ap",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-goth-baddie",
         "early": [
-          "Rakan",
-          "Yorick",
-          "Karma",
-          "Yunara"
+          "Elise",
+          "Sett",
+          "Lucian",
+          "Ezreal"
         ],
         "items": [
-          "Archangel's Staff",
-          "Warmog's Armor",
-          "Tear of the Goddess",
-          "Needlessly Large Rod"
+          "Spear of Shojin",
+          "Infinity Edge",
+          "B.F. Sword",
+          "Sparring Gloves"
         ],
         "tips": [
-          "L'emblème Colosse va le mieux sur Kennen ; les objets de Zyra passent avant ceux du second carry.",
-          "Étape 4 : vise 6 Colosses, Zyra et un second carry, puis niveau 9 une fois Zyra 2★."
+          "Enchaîne les victoires aux étapes 2 et 3 en privilégiant les composants épée ; Leona ou Galio 2★ tiennent la ligne avant en attendant Dr. Mundo 2★.",
+          "Avec assez de vie, sacrifie l'étape 4 pour atteindre le niveau 9 en 5-1 ou 5-2 avec environ 70 PO ; Nunu porte les objets de mana et d'utilité."
         ]
       }
     },
     {
-      "id": "flora-malphite",
-      "name": "Flora fatalis · Malphite",
+      "id": "sona-max-cap",
+      "name": "Sona niveau 10",
       "carries": [
-        "Malphite",
-        "Azir"
+        "Sona",
+        "Zeri"
       ],
       "units": [
-        "Malphite",
-        "Soraka",
-        "Zyra",
-        "Azir",
-        "Fiddlesticks"
+        "Sona",
+        "Smeech",
+        "Zeri",
+        "Dr. Mundo",
+        "Mel",
+        "Rakan",
+        "Galio",
+        "Leona",
+        "K'Sante",
+        "Garen"
       ],
       "bm": {
-        "tier": "B",
-        "style": "Niveau 8/9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#flora-fatalis",
+        "tier": "A",
+        "style": "Niveau 9/10 rapide",
+        "url": "https://bunnymuffins.lol/meta/#sona-max-cap",
         "tips": [
-          "La synergie Flora fatalis est obligatoire.",
-          "Les augments d'emblème et de synergie vont très bien avec."
+          "Il faut débloquer Sona puis atteindre le niveau 10 : à garder pour les parties où les ressources abondent, idéalement avec des augments d'économie.",
+          "Objets de mana et de PA sur Sona, mais pas de Lance de Shojin : elle n'attaque pas, l'objet ne lui servirait à rien."
         ]
       },
       "ta": {
-        "title": "Malphite AP Flex",
-        "tier": "C",
+        "title": "Sona Max Cap",
+        "tier": "B",
         "trend": "",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-soraka-flex",
+        "style": "Niveau 9 rapide",
+        "difficulty": "Difficile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-sona-max-cap",
         "early": [
-          "Rakan",
-          "Yorick",
-          "Karma",
-          "Yunara"
+          "Kobuko",
+          "Ziggs",
+          "Zoe",
+          "Renekton"
         ],
         "items": [
-          "Gargoyle Stoneplate",
           "Tear of the Goddess",
           "Needlessly Large Rod",
-          "Recurve Bow"
+          "Negatron Cloak",
+          "Giant's Belt"
         ],
         "tips": [
-          "Construis autour de Malphite et Azir avec 2 Flora fatalis ; prends Ezreal ou Zyra selon tes objets.",
-          "Étape 4 : roll pour Malphite, mais reste flexible selon ce que tu trouves."
+          "Ouvre avec plusieurs unités Collab et enchaîne les victoires : il faut garder beaucoup de PV pour aller jusqu'au niveau 10.",
+          "Étape 4 : accepte de perdre quelques manches pour préparer le niveau 9, roll pour stabiliser, puis monte 10 ; Sona K/DA sert à débloquer Smeech avant de passer Heartsteel."
         ]
       }
     },
     {
-      "id": "primitif-sivir",
-      "name": "Primitif · Sivir et Nidalee",
+      "id": "gu-feng-xayah",
+      "name": "Gu Feng · Xayah et Wukong",
       "carries": [
-        "Sivir",
-        "Nidalee"
+        "Xayah",
+        "Wukong"
       ],
       "units": [
-        "Nidalee",
-        "Sivir",
-        "Malphite",
-        "Sentinel",
-        "Ashe",
-        "Kog'Maw",
-        "Rakan",
-        "Shen"
+        "Xayah",
+        "Wukong",
+        "Janna",
+        "Lee Sin",
+        "Alune",
+        "Leona",
+        "K'Sante",
+        "Dr. Mundo",
+        "Miss Fortune"
+      ],
+      "bm": {
+        "tier": "A",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#gu-feng",
+        "tips": [
+          "Risquée mais forte : il faut une Xayah dès l'étape 3, beaucoup de PV à l'étape 4 et les moyens d'atteindre le niveau 9. Tous les déblocages (Wukong, Lee Sin, Janna) passent par elle.",
+          "Xayah lance des sorts : Lance de Shojin ou Buff bleu, Lame d'infini et Dernier souffle, sans objets à l'impact. Si Janna est hors d'atteinte, Yuumi porte ses objets."
+        ]
+      },
+      "ta": {
+        "title": "Gu Feng Xayah",
+        "tier": "A",
+        "situational": true,
+        "trend": "",
+        "style": "Niveau 9 rapide",
+        "difficulty": "Difficile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-gu-feng",
+        "early": [
+          "Elise",
+          "Sett",
+          "Lucian",
+          "Ezreal"
+        ],
+        "items": [
+          "Spear of Shojin",
+          "Infinity Edge",
+          "Giant's Belt",
+          "Chain Vest"
+        ],
+        "tips": [
+          "Seulement avec une Xayah trouvée avant le carrousel de l'étape 3, des objets physiques et une série de victoires ; à éviter en série de défaites.",
+          "Joue Xayah au plus vite et garde des intérêts pour débloquer Janna ; niveau 8 pour Xayah et Wukong 2★, puis niveau 9. Place Janna face au carry adverse."
+        ]
+      }
+    },
+    {
+      "id": "ionic-spark-jinx",
+      "name": "Ionic Spark · Jinx et Gwen",
+      "carries": [
+        "Jinx",
+        "Gwen"
+      ],
+      "units": [
+        "Jinx",
+        "Gwen",
+        "Shyvana",
+        "Miss Fortune",
+        "Aurora",
+        "Leona",
+        "Elise",
+        "Annie"
       ],
       "bm": {
         "tier": "B",
-        "style": "Niveau 8 rapide",
-        "url": "https://bunnymuffins.lol/meta/#nidalee",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#7-ionic-spark",
         "tips": [
-          "Compo chère au niveau 8, qui prend des unités populaires.",
-          "Il faut beaucoup de BF Glaives ; l'étape 4 est ton moment fort. L'augment Lotus précieux aide."
+          "Demande un emblème Ionic Spark pour atteindre le palier de 7.",
+          "Lame enragée de Guinsoo et Lame d'infini sur Jinx ; Gwen et Miss Fortune complètent le plateau."
         ]
       },
       "ta": {
-        "title": "Primal Sivir",
-        "tier": "A",
-        "trend": "baisse",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-primal-hunters",
-        "early": [
-          "Yorick",
-          "Cinderling",
-          "Gromp",
-          "Scuttlecrab"
-        ],
-        "items": [
-          "Blue Buff",
-          "Infinity Edge",
-          "Bloodthirster",
-          "Edge of Night"
-        ],
-        "tips": [
-          "Ouvre avec des unités AD solides et fabrique tes objets vite ; au carrousel, l'Épée longue est un choix sûr car la compo en consomme beaucoup.",
-          "Kog'Maw et l'Infernal apportent l'utilitaire : garde tes autres objets pour les dégâts purs ou les tanks. Ashe peut remplacer Kog'Maw si tu as Dernier souffle.",
-          "Niveau 8 à l'étape 4 pour chercher Sivir et améliorer la ligne avant, puis niveau 9 une fois stable."
-        ]
-      }
-    },
-    {
-      "id": "ashe-9",
-      "name": "Ashe niveau 9",
-      "carries": [
-        "Ashe"
-      ],
-      "units": [
-        "Ashe",
-        "Maokai",
-        "Sett",
-        "Alune",
-        "Sivir"
-      ],
-      "bm": {
-        "tier": "C",
-        "style": "Niveau 9 rapide",
-        "url": "https://bunnymuffins.lol/meta/#ashe-9",
-        "tips": [
-          "Variante niveau 9 à partir d'un plateau Ahri ou Sivir.",
-          "Ashe a besoin de la Lance de Shojin ; prends le bonus Primitif de soin."
-        ]
-      },
-      "ta": {
-        "title": "Ashe Juggernauts",
+        "title": "Ionic Spark Jinx Gwen",
         "tier": "B",
         "trend": "hausse",
         "style": "Niveau 8 rapide",
-        "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-ashe-juggernauts",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-ionic-spark",
         "early": [
-          "Karma",
-          "Rakan",
-          "Yorick",
-          "Yunara"
+          "Sett",
+          "Elise",
+          "Yunara",
+          "Annie"
         ],
         "items": [
-          "Infinity Edge",
-          "Warmog's Armor",
-          "Recurve Bow",
-          "B.F. Sword"
+          "Guinsoo's Rageblade",
+          "B.F. Sword",
+          "Sparring Gloves",
+          "Giant's Belt"
         ],
         "tips": [
-          "Option de repli si tu joues déjà des Colosses ; l'emblème Colosse permet d'en avoir 6.",
-          "Une fois stable, monte 9, cherche Ashe et passe aux unités 5 PO."
+          "Ouvre avec des Ionic Spark améliorées et les objets sur Yunara, à transférer sur Jinx ; Aurora garde les objets PA jusqu'au déblocage de Gwen.",
+          "7 Ionic Spark sert surtout à accumuler des ressources : au niveau 8, cherche Jinx et Shyvana 2★, puis redescends à 5 au niveau 9 pour faire de la place aux 5 PO."
         ]
       }
     },
     {
-      "id": "ahri-zyra",
-      "name": "Fleur spirituelle · Ahri et Zyra",
+      "id": "viego-briar",
+      "name": "Viego et Briar reroll",
       "carries": [
-        "Ahri",
-        "Zyra"
+        "Viego",
+        "Briar"
       ],
       "units": [
-        "Ahri",
-        "Zyra",
-        "Alune",
-        "Karma"
+        "Viego",
+        "Briar",
+        "Amumu",
+        "Kayn",
+        "Camille",
+        "Yasuo",
+        "Yone",
+        "Garen"
       ],
       "bm": {
-        "tier": "C",
-        "style": "",
-        "url": "https://bunnymuffins.lol/meta/#ahri",
-        "tips": []
+        "tier": "B",
+        "style": "Reroll 3 PO",
+        "url": "https://bunnymuffins.lol/meta/#slayer-reroll",
+        "tips": [
+          "Demande un Viego trouvé tôt ; un artefact qui rapporte de l'or sur Viego la rend bien plus forte."
+        ]
       },
       "ta": {
-        "title": "Ahri Zyra",
-        "tier": "A",
-        "situational": true,
+        "title": "Slayer Viego Briar Reroll",
+        "tier": "B",
+        "trend": "",
+        "style": "Reroll 3 PO",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-slayer-viego",
+        "early": [
+          "Elise",
+          "Kayn",
+          "Sett",
+          "Viego"
+        ],
+        "items": [
+          "Infinity Edge",
+          "Gargoyle Stoneplate",
+          "B.F. Sword",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Très gourmande en épées : vise une ouverture Viego en série de victoires et prends augments et carrousels d'épées. Les artefacts lui vont très bien.",
+          "Viego, Briar et Amumu 2★ en 4-1, puis économie et roll lentement pour les 3★ ; ne place aucun allié à côté d'Amumu."
+        ]
+      }
+    },
+    {
+      "id": "classical-jazz",
+      "name": "Jazz classique · Jhin et Thresh",
+      "carries": [
+        "Jhin",
+        "Thresh"
+      ],
+      "units": [
+        "Jhin",
+        "Thresh",
+        "Vladimir",
+        "Mel",
+        "Lucian",
+        "Nasus",
+        "Galio",
+        "K'Sante"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#classical-jazz",
+        "tips": [
+          "Il faut débloquer Thresh, ce qui est difficile ; Lame d'infini et Dernier souffle sur Jhin, Plaque de la gargouille sur Thresh.",
+          "Nasus équipé d'un objet de tank en début de partie mène naturellement vers cette ligne ; Bodyguard Training est un très bon augment."
+        ]
+      },
+      "ta": {
+        "title": "Classical Jazz Jhin",
+        "tier": "B",
         "trend": "baisse",
         "style": "Niveau 8 rapide",
         "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-spellweavers",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-jhin-flex",
         "early": [
-          "Rakan",
-          "Yorick",
-          "Karma",
-          "Yunara"
+          "Lillia",
+          "Renata Glasc",
+          "Nasus",
+          "Samira"
+        ],
+        "items": [
+          "Gargoyle Stoneplate",
+          "B.F. Sword",
+          "Sparring Gloves",
+          "Recurve Bow"
+        ],
+        "tips": [
+          "Renata et Nasus tôt sont le meilleur moyen de débloquer Thresh ; équipe-le dès qu'il arrive, idéalement vers le milieu de l'étape 3.",
+          "Niveau 8 en 4-1 ou 4-2 pour Jhin 2★, Thresh 2★ et Mel, puis niveau 9 pour Smeech ; donne un objet de mana à Vladimir, et ne vise 6 Classical qu'avec l'emblème."
+        ]
+      }
+    },
+    {
+      "id": "beach-pop-graves",
+      "name": "Beach Pop · Graves",
+      "carries": [
+        "Graves",
+        "Yuumi"
+      ],
+      "units": [
+        "Graves",
+        "Yuumi",
+        "Vladimir",
+        "Taliyah",
+        "Zac",
+        "Pyke",
+        "Zoe",
+        "Taric",
+        "Illaoi"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#beach-pop",
+        "tips": [
+          "Seulement avec un emblème Beach Pop pour gagner un palier.",
+          "Objets de mana et de PA sur Vladimir ou Yuumi ; Graves, Zac et Pyke font le reste."
+        ]
+      },
+      "ta": {
+        "title": "Beach Rock",
+        "tier": "B",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-beach-rock",
+        "early": [
+          "Taric",
+          "Zoe",
+          "Annie",
+          "Renekton"
         ],
         "items": [
           "Spear of Shojin",
           "Jeweled Gauntlet",
-          "Giant's Belt",
-          "Tear of the Goddess"
+          "Gargoyle Stoneplate",
+          "Giant's Belt"
         ],
         "tips": [
-          "L'augment Bronze pour la vie la renforce nettement.",
-          "En série de victoires, vise 5 Fleur spirituelle au niveau 8 avec Karma, puis niveau 9 pour Alune."
+          "Ouverture Beach Pop en série de victoires : objets PA sur Zoe, objets de tank sur Taric. Un 5 PO trouvé tôt sert à débloquer Taliyah, même sur une manche contre les monstres.",
+          "Étape 4 : niveau 8 pour 7 Beach Pop et Yuumi, améliore les 4 PO qui portent des objets, puis garde de l'or pour Pyke avant le niveau 9."
         ]
       }
     },
     {
-      "id": "rengar-tristana",
-      "name": "Fæ · Rengar et Tristana",
+      "id": "kda-neeko",
+      "name": "K/DA reroll · Neeko",
       "carries": [
-        "Rengar",
-        "Tristana"
+        "Neeko",
+        "Gragas"
       ],
       "units": [
-        "Rengar",
-        "Tristana",
-        "Rammus"
+        "Neeko",
+        "Gragas",
+        "Seraphine",
+        "Lillia",
+        "Evelynn",
+        "Ekko",
+        "Kai'Sa",
+        "Leona",
+        "Akali"
       ],
       "bm": {
-        "tier": "C",
-        "style": "Reroll",
-        "url": "https://bunnymuffins.lol/meta/#trist-rengar",
-        "tips": []
+        "tier": "B",
+        "style": "Reroll 1 PO",
+        "url": "https://bunnymuffins.lol/meta/#kda-reroll",
+        "tips": [
+          "Il faut deux jeux d'objets PA et assez d'or pour monter Neeko, Lillia et Gragas 3★ ; Gragas 3★ donne le plafond le plus haut.",
+          "Les paliers qui comptent sont 13 puis 15 étoiles K/DA : compte tes étoiles avant de monter de niveau."
+        ]
       },
       "ta": {
-        "title": "Sprykin Fae Rengar",
+        "title": "K/DA Reroll",
         "tier": "B",
-        "situational": true,
-        "trend": "",
-        "style": "Reroll 3 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-fae-tristana-copy",
-        "early": [
-          "Rakan",
-          "Xayah",
-          "Yorick",
-          "Rengar"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Edge of Night",
-          "Negatron Cloak",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "Seulement avec l'emblème sur Rengar ; active vite 4 Fæ pour générer de l'or. Place Rengar du même côté que les carrys adverses.",
-          "Étape 4 : niveau 7 et roll au-dessus de 50 PO pour Rengar et Rammus 3★."
-        ]
-      }
-    },
-    {
-      "id": "incantateur-nidalee",
-      "name": "Incantateur · Nidalee",
-      "carries": [
-        "Nidalee",
-        "Morgana"
-      ],
-      "units": [
-        "Nidalee",
-        "Morgana",
-        "Kog'Maw",
-        "Vi",
-        "Scuttlecrab"
-      ],
-      "bm": {
-        "tier": "C",
-        "style": "",
-        "url": "https://bunnymuffins.lol/meta/#invoker",
-        "tips": []
-      }
-    },
-    {
-      "id": "alune-9",
-      "name": "Alune PA niveau 9",
-      "carries": [
-        "Alune"
-      ],
-      "units": [
-        "Alune",
-        "Morgana",
-        "Lux"
-      ],
-      "ta": {
-        "title": "Alune AP Fast 9",
-        "tier": "S",
         "trend": "baisse",
-        "style": "Niveau 9 rapide",
-        "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-ap-95",
-        "early": [
-          "Karma",
-          "Rakan",
-          "Yorick",
-          "Yunara"
-        ],
-        "items": [
-          "Spear of Shojin",
-          "Needlessly Large Rod",
-          "Tear of the Goddess",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "Étape 2 : objets PA et série de victoires avec Fleur spirituelle, Karma et les Tisseurs de sorts.",
-          "Atteins le niveau 9 au début de l'étape 5 avec environ 70 PO pour chercher les 5 PO ; termine avec Lux plutôt que Morgana."
-        ]
-      }
-    },
-    {
-      "id": "maman-raptor",
-      "name": "Sylvestre · Maman Raptor reroll",
-      "carries": [
-        "Mama Beak"
-      ],
-      "units": [
-        "Mama Beak",
-        "Hecarim",
-        "Krug",
-        "Alistar",
-        "Xayah"
-      ],
-      "ta": {
-        "title": "Mamawood",
-        "tier": "C",
-        "trend": "hausse",
-        "style": "Reroll 3 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-mamawood",
-        "early": [
-          "Ornn",
-          "Varus",
-          "Xayah",
-          "Shen"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Hextech Gunblade",
-          "Gargoyle Stoneplate",
-          "Chain Vest"
-        ],
-        "tips": [
-          "Maman Raptor porte l'équipe ; son meilleur objet est la Lame enragée de Guinsoo de la lumière. Tank idéal : Hecarim 3★, sinon Krug ou Alistar.",
-          "Étape 4 : roll jusqu'à Maman Raptor et ton tank 2★, puis économise et roll lentement pour les 3★."
-        ]
-      }
-    },
-    {
-      "id": "fae-tristana",
-      "name": "Fæ · Tristana reroll",
-      "carries": [
-        "Tristana",
-        "Vi"
-      ],
-      "units": [
-        "Tristana",
-        "Vi",
-        "Rammus",
-        "Sivir"
-      ],
-      "ta": {
-        "title": "Fae Tristana",
-        "tier": "C",
-        "trend": "hausse",
-        "style": "Reroll 3 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-sprykin-trist",
-        "early": [
-          "Rakan",
-          "Varus",
-          "Xayah",
-          "Hecarim"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Hextech Gunblade",
-          "B.F. Sword",
-          "Recurve Bow"
-        ],
-        "tips": [
-          "Seulement avec l'emblème Fæ ; active 4 Fæ le plus tôt possible.",
-          "Étape 4 : niveau 7 et roll au-dessus de 50 PO pour Tristana et Rammus 3★ ; les objets AD en trop vont sur Sivir."
-        ]
-      }
-    },
-    {
-      "id": "teemo-reroll",
-      "name": "Sylvestre · Teemo reroll",
-      "carries": [
-        "Teemo",
-        "LeBlanc"
-      ],
-      "units": [
-        "Teemo",
-        "LeBlanc",
-        "Morgana"
-      ],
-      "ta": {
-        "title": "Teemowood",
-        "tier": "B",
-        "trend": "hausse",
-        "style": "Reroll 2 PO",
+        "style": "Reroll 1 PO",
         "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-sprykin-teemo-copy",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-kda-reroll",
         "early": [
-          "Kobuko",
-          "Rek'Sai",
-          "Veigar",
-          "Teemo"
+          "Kennen",
+          "Lillia",
+          "Neeko",
+          "Seraphine"
         ],
         "items": [
+          "Spear of Shojin",
+          "Jeweled Gauntlet",
           "Gargoyle Stoneplate",
-          "Spear of Shojin",
-          "Void Staff",
-          "Needlessly Large Rod"
-        ],
-        "tips": [
-          "Équipe Teemo dès l'étape 2 : plus il lance son sort, plus ses champignons rapportent.",
-          "Étape 3 : niveau 6 et roll pour les 2★, puis économise et roll lentement au-dessus de 50 PO pour le 3★."
-        ]
-      }
-    },
-    {
-      "id": "warwick-reroll",
-      "name": "Ronce-obscure · Warwick reroll",
-      "carries": [
-        "Warwick"
-      ],
-      "units": [
-        "Warwick",
-        "Murkwolf",
-        "Krug",
-        "Brambleback"
-      ],
-      "ta": {
-        "title": "Warwick Reroll",
-        "tier": "C",
-        "trend": "baisse",
-        "style": "Reroll 2 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-warwick-rr",
-        "early": [
-          "Kobuko",
-          "Rek'Sai",
-          "Murkwolf",
-          "Warwick"
-        ],
-        "items": [
-          "Spear of Shojin",
-          "Titan's Resolve",
-          "B.F. Sword",
-          "Giant's Belt"
-        ],
-        "tips": [
-          "Mets une unité 3★, idéalement Krug, sur la case centrale de Ronce-obscure.",
-          "Sans Lance de Shojin à l'étape 2, une série de défaites assure un bon choix au carrousel. Ensuite, niveau 6 et roll pour Warwick 2★ avec 4 Ronce-obscure et 2 Saccageurs."
-        ]
-      }
-    },
-    {
-      "id": "morgana-assemblee",
-      "name": "Assemblée · Morgana (série de défaites)",
-      "carries": [
-        "Morgana",
-        "Kog'Maw"
-      ],
-      "units": [
-        "Morgana",
-        "Kog'Maw",
-        "Brambleback",
-        "Sentinel"
-      ],
-      "ta": {
-        "title": "Cashout Morgana",
-        "tier": "C",
-        "trend": "",
-        "style": "Série de défaites",
-        "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-cashout-morgana",
-        "early": [
-          "Kobuko",
-          "Pebbles",
-          "Teemo",
-          "Rammus"
-        ],
-        "items": [
-          "Morellonomicon",
-          "Void Staff",
-          "Needlessly Large Rod",
           "Tear of the Goddess"
         ],
         "tips": [
-          "Se joue en encaissant l'Assemblée : vise 250 essences ou plus.",
-          "Étape 4 : encaisse ou roll au niveau 8 pour Morgana 2★, Sentinelle et un Incantateur à 4 PO."
+          "Objets sur Neeko et Lillia pour la série de victoires ; en fin de partie, transfère ceux de Neeko sur Evelynn.",
+          "Pas d'or dans l'expérience à l'étape 2 ; après ton premier 3★, niveau 6 pour les 2 PO, puis vise 15 étoiles K/DA au total."
         ]
       }
     },
     {
-      "id": "aphelios-sylvestre",
-      "name": "Sylvestre · Aphelios",
+      "id": "bard-amumu",
+      "name": "Bard et Amumu reroll",
       "carries": [
-        "Aphelios",
-        "Ezreal"
+        "Bard"
       ],
       "units": [
-        "Aphelios",
-        "Ezreal",
-        "Gnar",
-        "Lux"
+        "Bard",
+        "Amumu",
+        "Mel",
+        "Jax",
+        "Galio",
+        "K'Sante",
+        "Swain"
       ],
+      "bm": {
+        "tier": "B",
+        "style": "Reroll 3 PO",
+        "url": "https://bunnymuffins.lol/meta/#bard-reroll",
+        "tips": [
+          "Bard a besoin de ses meilleurs objets PA ; Amumu tanke et Mel complète le plateau. Galio 3★ est difficile à obtenir.",
+          "Scoute d'abord les joueurs Jazz : change de ligne si plusieurs d'entre eux prennent des Bard ou si Amumu est disputé."
+        ]
+      },
       "ta": {
-        "title": "Aphelios Elderwood",
-        "tier": "A",
-        "situational": true,
+        "title": "Sad Sax",
+        "tier": "B",
         "trend": "",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-aphelios-vanguards-copy",
+        "style": "Reroll 3 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-sad-sax",
         "early": [
-          "Varus",
-          "Ornn",
-          "Xayah",
-          "Shen"
+          "Sett",
+          "Yunara",
+          "Elise",
+          "Bard"
         ],
         "items": [
-          "Recurve Bow",
-          "B.F. Sword",
-          "Sparring Gloves",
-          "Chain Vest"
+          "Jeweled Gauntlet",
+          "Nashor's Tooth",
+          "Gargoyle Stoneplate",
+          "Giant's Belt"
         ],
         "tips": [
-          "Étape 2 : début de partie AD agressif avec Ultrarapide ; fabrique sans attendre les objets parfaits.",
-          "Étape 4 : niveau 8, roll pour Aphelios et Ezreal, vise 7 Sylvestre, puis niveau 9 pour Gnar et Lux."
+          "Ne donne pas le cor à Bard : son sort ne ferait plus aucun dégât.",
+          "Bard et Amumu 2★ en 4-1, puis économie et roll lentement pour un 3★ avant de monter pour les 5 PO."
         ]
       }
     },
     {
-      "id": "solaire-eclipse",
-      "name": "Solaire · Aphelios (Éclipse)",
+      "id": "pentakill-7",
+      "name": "Pentakill · Mordekaiser",
       "carries": [
-        "Aphelios"
+        "Mordekaiser",
+        "Kayle"
       ],
       "units": [
-        "Aphelios",
-        "Lux",
-        "Lillia",
-        "Amumu",
-        "Sentinel"
+        "Mordekaiser",
+        "Kayle",
+        "Yorick",
+        "Garen",
+        "Viego",
+        "Mel",
+        "Olaf",
+        "Karthus",
+        "Nidalee"
       ],
-      "ta": {
-        "title": "Solar Eclipse",
+      "bm": {
         "tier": "B",
-        "situational": true,
-        "trend": "",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#7-pentakill",
+        "tips": [
+          "Nettement meilleure avec un emblème Pentakill pour atteindre 7 unités.",
+          "Lame enragée de Guinsoo sur Mordekaiser, plus un objet qui le protège des contrôles ou d'une mort trop rapide ; garde-le derrière ton tank principal."
+        ]
+      },
+      "ta": {
+        "title": "Chordekaiser",
+        "tier": "C",
+        "trend": "baisse",
         "style": "Niveau 8 rapide",
         "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-solar-eclipse",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-chordekaiser",
         "early": [
-          "Camille",
-          "Leona",
-          "Akali",
-          "Shen"
+          "Olaf",
+          "Gnar",
+          "Annie",
+          "Karthus"
         ],
         "items": [
           "Guinsoo's Rageblade",
-          "Warmog's Armor",
-          "Chain Vest",
-          "Sparring Gloves"
-        ],
-        "tips": [
-          "L'emblème Lunaire évite de dépendre d'Alune : prends la Spatule au carrousel si tu peux.",
-          "Étape 4 : niveau 8 et cherche une ligne avant qui tient le temps qu'Éclipse se déclenche (Lillia 2★ est la plus simple)."
-        ]
-      }
-    },
-    {
-      "id": "infernal-ashe",
-      "name": "Infernal · Lux et Ashe",
-      "carries": [
-        "Ashe",
-        "Lux"
-      ],
-      "units": [
-        "Ashe",
-        "Lux",
-        "Sivir",
-        "Vi",
-        "Lillia"
-      ],
-      "ta": {
-        "title": "Inferno Fast 9",
-        "tier": "C",
-        "situational": true,
-        "trend": "",
-        "style": "Niveau 8 rapide",
-        "difficulty": "Difficile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-inferno-fast-9",
-        "early": [
-          "Karma",
-          "Rakan",
-          "Yorick",
-          "Yunara"
-        ],
-        "items": [
-          "Infinity Edge",
-          "Warmog's Armor",
+          "Needlessly Large Rod",
           "Recurve Bow",
           "B.F. Sword"
         ],
         "tips": [
-          "Seulement avec l'emblème Infernal ; Lux la rend bien plus forte.",
-          "Quand tu trouves Ashe, donne-lui l'emblème Infernal et la Lance de Shojin."
+          "Ouvre avec des Pentakill améliorés et une Lame enragée de Guinsoo pour Mordekaiser ; sans elle, la compo est faible et une série de défaites peut valoir mieux.",
+          "Garde chaque copie Pentakill jusqu'au 2★ pour débloquer Mordekaiser, puis niveau 8 pour lui et des tanks à 4 PO. Garen tanke avec des objets de bouclier, Yorick avec des objets de tank purs."
         ]
       }
     },
     {
-      "id": "alistar-yunara",
-      "name": "Alistar et Yunara reroll",
+      "id": "kda-ahri",
+      "name": "K/DA · Ahri, Akali et Kai'Sa",
       "carries": [
-        "Yunara"
+        "Ahri",
+        "Kai'Sa",
+        "Akali"
       ],
       "units": [
-        "Yunara",
-        "Alistar",
-        "Kennen"
+        "Ahri",
+        "Akali",
+        "Kai'Sa",
+        "Evelynn",
+        "Leona",
+        "Lillia",
+        "Neeko",
+        "Gragas"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#15-kda",
+        "tips": [
+          "Vise 15 étoiles K/DA ; Ahri porte les objets de mana et de PA.",
+          "Pas de Lame enragée de Guinsoo sur Kai'Sa ; Akali peut porter les objets d'utilité, son sort touche tout le plateau."
+        ]
+      },
+      "ta": {
+        "title": "K/DA Ahri Akali Kai'Sa",
+        "tier": "C",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-firestarter",
+        "early": [
+          "Lillia",
+          "Neeko",
+          "Gragas",
+          "Ekko"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Gargoyle Stoneplate",
+          "Tear of the Goddess",
+          "Recurve Bow"
+        ],
+        "tips": [
+          "Evelynn peut se débloquer dès les manches contre les monstres de l'étape 1 ; objets sur Neeko pour préparer Ahri.",
+          "Niveau 8 pour Ahri et Leona 2★ et le déblocage d'Akali ; sans 3★ de 3 PO en vue, monte au niveau 9 pour les 5 PO."
+        ]
+      }
+    },
+    {
+      "id": "jazz-ahri",
+      "name": "Jazz · Ahri et Mel",
+      "carries": [
+        "Ahri",
+        "Mel"
+      ],
+      "units": [
+        "Ahri",
+        "Mel",
+        "Leona",
+        "Viego",
+        "Galio",
+        "K'Sante",
+        "Swain",
+        "Garen",
+        "Smeech"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Niveau 8/9 rapide",
+        "url": "https://bunnymuffins.lol/meta/#jazz-ahri",
+        "tips": [
+          "Demande deux jeux d'objets de PA : un pour Ahri, un pour Mel.",
+          "Plateau fixe, sans place libre : inutile d'y glisser d'autres unités."
+        ]
+      }
+    },
+    {
+      "id": "hyperpop-ziggs",
+      "name": "Hyperpop · Ziggs reroll",
+      "carries": [
+        "Ziggs",
+        "Kobuko"
+      ],
+      "units": [
+        "Ziggs",
+        "Kobuko",
+        "Seraphine",
+        "Teemo",
+        "Lulu",
+        "Tristana",
+        "Swain"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Reroll 1 PO",
+        "url": "https://bunnymuffins.lol/meta/#hyperpop-reroll",
+        "tips": [
+          "Il faut Ziggs 2★ dès 2-2 ; Lame enragée de Guinsoo sur Ziggs.",
+          "Seraphine et Teemo complètent le plateau une fois les 3★ trouvés."
+        ]
+      },
+      "ta": {
+        "title": "Hyperpop Reroll",
+        "tier": "C",
+        "trend": "baisse",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-hyperpop-reroll",
+        "early": [
+          "Ziggs",
+          "Kobuko",
+          "Lulu",
+          "Seraphine"
+        ],
+        "items": [
+          "Gargoyle Stoneplate",
+          "Guinsoo's Rageblade",
+          "Needlessly Large Rod",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Roll quatre fois avant le carrousel de l'étape 2 pour débloquer Seraphine, et aligne toujours le maximum d'unités Hyperpop.",
+          "Étape 3 : roll lentement au-dessus de 50 PO au niveau 5 pour les 3★, avec trois objets sur Ziggs et sur Kobuko. En fin de partie, les objets d'utilité passent sur Teemo."
+        ]
+      }
+    },
+    {
+      "id": "draven-viego",
+      "name": "Draven et Viego reroll",
+      "carries": [
+        "Draven",
+        "Viego"
+      ],
+      "units": [
+        "Draven",
+        "Viego",
+        "Kai'Sa",
+        "Braum",
+        "Twisted Fate",
+        "Gnar",
+        "Yone",
+        "Yorick"
+      ],
+      "bm": {
+        "tier": "B",
+        "style": "Reroll 3 PO",
+        "url": "https://bunnymuffins.lol/meta/#draven-viego-reroll",
+        "tips": [
+          "Viego se renforce à chaque élimination : équipe-le tôt, idéalement avec un artefact.",
+          "Passer de 3 à 4 Trickshot augmente nettement les dégâts ; l'augment Sword Overflow lui convient bien."
+        ]
+      }
+    },
+    {
+      "id": "heartsteel-aphelios",
+      "name": "Heartsteel · Aphelios et Alune",
+      "carries": [
+        "Aphelios",
+        "Alune"
+      ],
+      "units": [
+        "Aphelios",
+        "Alune",
+        "Yone",
+        "Dr. Mundo",
+        "K'Sante",
+        "Kayn",
+        "Sett",
+        "Leona",
+        "Ezreal"
       ],
       "ta": {
-        "title": "Moo-nara",
+        "title": "Heartsteel Aphelios Alune",
+        "tier": "B",
+        "trend": "hausse",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-heartsteel",
+        "early": [
+          "Elise",
+          "Kayn",
+          "Sett",
+          "Ezreal"
+        ],
+        "items": [
+          "Infinity Edge",
+          "Gargoyle Stoneplate",
+          "Sparring Gloves",
+          "B.F. Sword"
+        ],
+        "tips": [
+          "Seulement avec l'emblème Heartsteel. Fabrique sans hésiter à l'étape 2 : la compo utilise presque tous les objets, portés d'abord par Kayn ou Ezreal.",
+          "Niveau 8 pour Yone ou Alune 2★, qui débloquent Aphelios ; garde Alune et Yone comme favoris, puis passe à Aphelios 2★ si tu as ses objets."
+        ]
+      }
+    },
+    {
+      "id": "xayah-jazz",
+      "name": "Jazz · Xayah et Wukong",
+      "carries": [
+        "Xayah",
+        "Wukong"
+      ],
+      "units": [
+        "Xayah",
+        "Wukong",
+        "Yone",
+        "Yuumi",
+        "Galio",
+        "Lucian",
+        "Illaoi",
+        "Rell",
+        "Smeech"
+      ],
+      "ta": {
+        "title": "Jazz Xayah Flex",
+        "tier": "B",
+        "trend": "hausse",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Difficile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-xayah-flex",
+        "early": [
+          "Gnar",
+          "Jax",
+          "Nasus",
+          "Samira"
+        ],
+        "items": [
+          "Spear of Shojin",
+          "Infinity Edge",
+          "Tear of the Goddess",
+          "Giant's Belt"
+        ],
+        "tips": [
+          "Ouvre en série de victoires avec des objets physiques et essaie de débloquer Thresh : tu pourras te rabattre sur le Jazz classique avec Jhin.",
+          "Aligne Xayah dès que tu la trouves pour préparer Wukong ; niveau 8 jusqu'à Xayah et Wukong 2★, puis niveau 9 pour Smeech."
+        ]
+      }
+    },
+    {
+      "id": "malzahar-reroll",
+      "name": "Malzahar reroll",
+      "carries": [
+        "Malzahar"
+      ],
+      "units": [
+        "Malzahar",
+        "Alune",
+        "Amumu",
+        "Ekko",
+        "Braum",
+        "Neeko",
+        "Lux",
+        "Dr. Mundo"
+      ],
+      "ta": {
+        "title": "Prodigy Malzahar Reroll",
+        "tier": "B",
+        "trend": "",
+        "style": "Reroll 3 PO",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-malzahar-prodigy",
+        "early": [
+          "Kennen",
+          "Neeko",
+          "Lillia",
+          "Malzahar"
+        ],
+        "items": [
+          "Gargoyle Stoneplate",
+          "Rabadon's Deathcap",
+          "Jeweled Gauntlet",
+          "Needlessly Large Rod"
+        ],
+        "tips": [
+          "Très gourmande en Baguettes ; Malzahar réduit déjà la résistance magique adverse, donc Bâton du vide et Étincelle ionique passent après.",
+          "Malzahar et un tank 2★ en 4-1, puis roll lentement pour le 3★ ; Ekko 3★ peut tanker si Amumu est disputé."
+        ]
+      }
+    },
+    {
+      "id": "senna-reroll",
+      "name": "True Damage · Senna reroll",
+      "carries": [
+        "Senna",
+        "Akali"
+      ],
+      "units": [
+        "Senna",
+        "Akali",
+        "Kennen",
+        "Ekko",
+        "Amumu",
+        "Yone",
+        "Xayah",
+        "Yasuo",
+        "K'Sante",
+        "Rell"
+      ],
+      "ta": {
+        "title": "True Damage Senna Reroll",
+        "tier": "B",
+        "trend": "",
+        "style": "Reroll 3 PO",
+        "difficulty": "Difficile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-sad-senna",
+        "early": [
+          "Kennen",
+          "Lillia",
+          "Qiyana",
+          "Senna"
+        ],
+        "items": [
+          "Spear of Shojin",
+          "Infinity Edge",
+          "Gargoyle Stoneplate",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Trois unités True Damage au plus vite : face A en série de victoires, face B si tu manques d'objets ou d'améliorations. Inutile d'attendre un énorme encaissement, 100 PO ou plus suffisent.",
+          "Vise Senna et un tank 2★ en 4-1, puis encaisse vite et choisis entre les 3★ et les unités 5 PO."
+        ]
+      }
+    },
+    {
+      "id": "karthus-annie",
+      "name": "Karthus et Annie reroll",
+      "carries": [
+        "Karthus",
+        "Seraphine"
+      ],
+      "units": [
+        "Karthus",
+        "Seraphine",
+        "Annie",
+        "Olaf",
+        "Taric",
+        "Braum",
+        "Yorick",
+        "Zac"
+      ],
+      "bm": {
         "tier": "C",
-        "situational": true,
+        "style": "Reroll 2 PO",
+        "url": "https://bunnymuffins.lol/meta/#karthus",
+        "tips": [
+          "Il faut débloquer Seraphine et deux jeux d'objets PA ; Seraphine 3★ est nécessaire pour atteindre le plafond de la compo.",
+          "À éviter si un joueur K/DA reroll te dispute Seraphine."
+        ]
+      },
+      "ta": {
+        "title": "Jugg Karthus",
+        "tier": "C",
+        "trend": "",
+        "style": "Reroll 2 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-jugg-karthus",
+        "early": [
+          "Graves",
+          "Gnar",
+          "Olaf",
+          "Karthus"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Tear of the Goddess",
+          "Giant's Belt",
+          "Chain Vest"
+        ],
+        "tips": [
+          "Roll quatre fois avant le carrousel de l'étape 2 pour débloquer Seraphine ; Zoe dépanne en attendant Karthus 2★.",
+          "Après le quatrième 3★, monte pour 6 Colosses ; Mel ou Vladimir s'ajoutent avec un emblème."
+        ]
+      }
+    },
+    {
+      "id": "ezreal-reroll",
+      "name": "Ezreal reroll",
+      "carries": [
+        "Ezreal",
+        "Lucian"
+      ],
+      "units": [
+        "Ezreal",
+        "Lucian",
+        "Nasus",
+        "Galio",
+        "K'Sante",
+        "Sett",
+        "Jhin",
+        "Yuumi"
+      ],
+      "ta": {
+        "title": "Lucian EZ",
+        "tier": "C",
         "trend": "",
         "style": "Reroll 2 PO",
         "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-moo-nara",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-lucian-ez",
         "early": [
-          "Karma",
-          "Yorick",
-          "Yunara",
-          "Azir"
+          "Elise",
+          "Kayn",
+          "Sett",
+          "Ezreal"
+        ],
+        "items": [
+          "Blue Buff",
+          "Infinity Edge",
+          "Gargoyle Stoneplate",
+          "B.F. Sword"
+        ],
+        "tips": [
+          "Ezreal 3★ est le carry principal et Nasus le tank par défaut ; Sett tanke en début de partie.",
+          "Après le 3★, monte de niveau pour finir avec 4 Encore, idéalement Jhin et Yuumi ; les objets physiques en trop vont sur Lucian."
+        ]
+      }
+    },
+    {
+      "id": "true-damage-yasuo",
+      "name": "True Damage · Yasuo et Akali",
+      "carries": [
+        "Yasuo",
+        "Akali"
+      ],
+      "units": [
+        "Yasuo",
+        "Akali",
+        "Yorick",
+        "Pyke",
+        "Yone",
+        "Kennen",
+        "Qiyana",
+        "Ekko"
+      ],
+      "ta": {
+        "title": "Gu Damage",
+        "tier": "C",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Difficile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-gu-damage",
+        "early": [
+          "Kennen",
+          "Ekko",
+          "Qiyana",
+          "Lillia"
+        ],
+        "items": [
+          "B.F. Sword",
+          "Giant's Belt",
+          "Sparring Gloves",
+          "Chain Vest"
+        ],
+        "tips": [
+          "Vise un gros encaissement True Damage (500 PO ou plus), sans jamais tomber à une seule vie pour autant.",
+          "En série de victoires, niveau 7 tôt pour Yasuo ; quand tu décroches, passe en face B. L'emblème True Damage aide à atteindre 5 unités tôt."
+        ]
+      }
+    },
+    {
+      "id": "kayn-katarina",
+      "name": "Kayn et Katarina reroll",
+      "carries": [
+        "Kayn",
+        "Katarina"
+      ],
+      "units": [
+        "Kayn",
+        "Katarina",
+        "Sett",
+        "Elise",
+        "Camille",
+        "Nasus",
+        "Briar",
+        "K'Sante"
+      ],
+      "ta": {
+        "title": "Slayer Kayn Katarina Reroll",
+        "tier": "C",
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-kaynarina",
+        "early": [
+          "Elise",
+          "Katarina",
+          "Sett",
+          "Kayn"
+        ],
+        "items": [
+          "Infinity Edge",
+          "Sterak's Gage",
+          "Sparring Gloves",
+          "Chain Vest"
+        ],
+        "tips": [
+          "Objets d'abord sur Kayn, puis sur le tank, puis sur Katarina.",
+          "En 3-1, roll jusqu'à 30 PO au niveau 4, puis roll lentement au niveau 5 jusqu'à cinq unités 3★ ; il faut ensuite atteindre le niveau 7 pendant l'étape 4."
+        ]
+      }
+    },
+    {
+      "id": "rock-vayne-locke",
+      "name": "Rock · Vayne et Locke",
+      "carries": [
+        "Vayne",
+        "Locke"
+      ],
+      "units": [
+        "Vayne",
+        "Locke",
+        "Olaf",
+        "Varus",
+        "Camille",
+        "Swain",
+        "Yorick",
+        "Twisted Fate",
+        "Pyke"
+      ],
+      "ta": {
+        "title": "Rock Vayne Locke",
+        "tier": "C",
+        "trend": "",
+        "style": "Niveau 8 rapide",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-rock-idol",
+        "early": [
+          "Olaf",
+          "Varus",
+          "Ezreal",
+          "Swain"
+        ],
+        "items": [
+          "Guinsoo's Rageblade",
+          "Infinity Edge",
+          "Sparring Gloves",
+          "Chain Vest"
+        ],
+        "tips": [
+          "L'idole Rock sert de tank en début de partie puis de carry au corps à corps ; prends un augment d'économie pour débloquer Pyke.",
+          "Ne te presse pas pour Vayne : à l'étape 4, débloque Vayne et Pyke, roll au niveau 8 pour Vayne 2★ et 7 Rock, puis niveau 9 pour les 5 PO."
+        ]
+      }
+    },
+    {
+      "id": "dig-on-this-jazz",
+      "name": "Jazz · Bard et Lucian reroll",
+      "carries": [
+        "Lucian",
+        "Bard"
+      ],
+      "units": [
+        "Lucian",
+        "Bard",
+        "Galio",
+        "Ziggs",
+        "Ezreal",
+        "Tristana",
+        "Swain",
+        "Smeech",
+        "Miss Fortune"
+      ],
+      "ta": {
+        "title": "Dig On This Jazz",
+        "tier": "A",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 3 PO",
+        "difficulty": "Moyen",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-dig-on-this-jazz",
+        "early": [
+          "Ziggs",
+          "Kobuko",
+          "Lucian",
+          "Galio"
         ],
         "items": [
           "Spear of Shojin",
           "Gargoyle Stoneplate",
-          "Recurve Bow",
-          "Sparring Gloves"
-        ],
-        "tips": [
-          "Objets sur Yunara d'abord, et série de victoires avec Fleur spirituelle.",
-          "Finis les 3★, puis monte de niveau : 3 Exécuteurs renforcent Yunara."
-        ]
-      }
-    },
-    {
-      "id": "elise-assemblee",
-      "name": "Assemblée · Elise reroll",
-      "carries": [
-        "Elise",
-        "Cassiopeia"
-      ],
-      "units": [
-        "Elise",
-        "Cassiopeia",
-        "Morgana",
-        "Diana"
-      ],
-      "ta": {
-        "title": "Coven Elise",
-        "tier": "C",
-        "situational": true,
-        "trend": "",
-        "style": "Reroll 2 PO",
-        "difficulty": "Moyen",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-coven-elise",
-        "early": [
-          "Camille",
-          "Caitlyn",
-          "Elise",
-          "Diana"
-        ],
-        "items": [
-          "Guinsoo's Rageblade",
-          "Titan's Resolve",
-          "Negatron Cloak",
-          "Chain Vest"
-        ],
-        "tips": [
-          "Prends l'augment Sombre rituel pour transformer l'or encaissé en puissance.",
-          "Étape 3 : niveau 6 et roll pour Elise 2★ ; encaisse l'Assemblée quand il te reste 25 à 30 PV."
-        ]
-      }
-    },
-    {
-      "id": "khazix-rival",
-      "name": "Rival · Kha'Zix reroll",
-      "carries": [
-        "Kha'Zix",
-        "Rengar"
-      ],
-      "units": [
-        "Kha'Zix",
-        "Rengar"
-      ],
-      "ta": {
-        "title": "Unrivaled Reroll",
-        "tier": "C",
-        "situational": true,
-        "trend": "",
-        "style": "Reroll 3 PO",
-        "difficulty": "",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-unrivaled-reroll",
-        "early": [
-          "Kobuko",
-          "Rek'Sai",
-          "Kha'Zix",
-          "Rengar"
-        ],
-        "items": [
-          "Edge of Night",
           "B.F. Sword",
-          "Chain Vest",
           "Needlessly Large Rod"
         ],
         "tips": [
-          "Kha'Zix améliore ses objets en enchaînant les éliminations.",
-          "Renforce la ligne avant ; au niveau 7, roll pour les 2★, puis roll lentement au-dessus de 50 PO pour les 3★."
+          "Seulement avec l'augment Jazz « Dig On This ». Ouvre avec Ziggs 2★ et Bard pour enchaîner les victoires, et débloque Kobuko et Tristana pour profiter tôt des récompenses Hyperpop.",
+          "Niveau 7 (dès 3-5 si tu es riche) pour Bard, Galio et Lucian 2★, puis roll lentement pour les 3★ avant de monter pour Smeech. Ne donne pas le cor à Bard : son sort ne ferait plus de dégâts."
         ]
       }
     },
     {
-      "id": "xayah-rakan-reroll",
-      "name": "Fæ · Xayah et Rakan reroll",
+      "id": "kda-eve-kaisa",
+      "name": "K/DA · Kai'Sa et Evelynn reroll",
       "carries": [
-        "Xayah",
-        "Rakan"
+        "Kai'Sa",
+        "Evelynn"
       ],
       "units": [
-        "Xayah",
-        "Rakan",
+        "Kai'Sa",
+        "Evelynn",
+        "Gragas",
+        "Ekko",
         "Lillia",
-        "Sejuani",
-        "Lux"
+        "Leona",
+        "Akali",
+        "Samira",
+        "Neeko"
       ],
       "ta": {
-        "title": "Embiggen Xayah",
-        "tier": "C",
-        "trend": "nouveau",
-        "style": "Reroll 1 PO",
+        "title": "KDA Eve Kai'Sa",
+        "tier": "B",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 3 PO",
         "difficulty": "Facile",
-        "url": "https://tftacademy.com/tierlist/comps/set-18-embiggen-xayah",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-kda-eve-kaisa",
         "early": [
-          "Ornn",
-          "Rakan",
-          "Varus",
-          "Xayah"
+          "Lillia",
+          "Nasus",
+          "Samira",
+          "Kai'Sa"
         ],
         "items": [
           "Guinsoo's Rageblade",
-          "Adaptive Helm",
+          "Gargoyle Stoneplate",
           "B.F. Sword",
           "Recurve Bow"
         ],
         "tips": [
-          "Monte d'abord Xayah et Rakan 3★, puis les Solaires 3★ ; donne des objets de mana à Rakan pour accélérer Xayah.",
-          "Étape 2 : seulement avec des améliorations tôt ou un bon augment de combat. Étapes 3-4 : roll lentement au-dessus de 50 PO pour les 3★, puis roll au niveau 6 pour les Solaires ; vise 4 Fæ et 3 Solaire."
+          "Seulement avec l'augment qui associe Evelynn et Kai'Sa, et de préférence avec une série de victoires : la compo consomme beaucoup d'objets et d'or. Débloque Evelynn dès les monstres de l'étape 1.",
+          "Kai'Sa, Evelynn et un tank 2★ (Gragas ou Ekko, le premier amélioré) en 4-1, puis roll lentement pour un 3★ et monte pour 15 étoiles K/DA avec Akali."
+        ]
+      }
+    },
+    {
+      "id": "renekton-reroll",
+      "name": "Renekton reroll",
+      "carries": [
+        "Renekton",
+        "Ashe"
+      ],
+      "units": [
+        "Renekton",
+        "Ashe",
+        "Zac",
+        "Jax",
+        "K'Sante",
+        "Bard",
+        "Vi",
+        "Galio"
+      ],
+      "ta": {
+        "title": "Lifeguard on Duty Renekton",
+        "tier": "B",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 2 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-lifeguard-on-duty-renekton",
+        "early": [
+          "Taric",
+          "Ashe",
+          "Renekton",
+          "Sett"
+        ],
+        "items": [
+          "Sterak's Gage",
+          "Gargoyle Stoneplate",
+          "Crownguard",
+          "Infinity Edge"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros de Renekton. Objets d'abord sur Renekton, puis sur le tank, puis sur Ashe ; plus ton tank tient, plus Renekton fait de dégâts.",
+          "Niveau 6 à l'étape 3 pour Renekton 2★, puis roll lentement pour le 3★ ; Jax 3★ reste un luxe."
+        ]
+      }
+    },
+    {
+      "id": "kennen-reroll",
+      "name": "Kennen reroll",
+      "carries": [
+        "Kennen"
+      ],
+      "units": [
+        "Kennen",
+        "Leona",
+        "Akali",
+        "Jax",
+        "Ekko",
+        "Lillia",
+        "Nasus",
+        "K'Sante"
+      ],
+      "ta": {
+        "title": "He's Electric Kennen",
+        "tier": "B",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-hes-electric-kennen",
+        "early": [
+          "Kennen",
+          "Qiyana",
+          "Ekko",
+          "Lillia"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Hand of Justice",
+          "Giant's Belt",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros de Kennen. Commence avec True Damage pour gagner des ressources ; sans gros encaissement, vise au moins 60 PO.",
+          "Roll lentement au niveau 5 pour Kennen 3★, place-le du côté du carry adverse, puis monte pour une ligne avant solide ; Akali termine le plateau."
+        ]
+      }
+    },
+    {
+      "id": "kda-lillia",
+      "name": "K/DA · Lillia reroll",
+      "carries": [
+        "Lillia"
+      ],
+      "units": [
+        "Lillia",
+        "Neeko",
+        "Gragas",
+        "Ekko",
+        "Evelynn",
+        "Seraphine",
+        "Leona",
+        "Ahri"
+      ],
+      "ta": {
+        "title": "Dancin' n' Prancin' Lillia",
+        "tier": "C",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-dancin-n-prancin-lillia",
+        "early": [
+          "Lillia",
+          "Neeko",
+          "Seraphine",
+          "Kennen"
+        ],
+        "items": [
+          "Bloodthirster",
+          "Archangel's Staff",
+          "Titan's Resolve",
+          "Needlessly Large Rod"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros de Lillia : roll quatre fois avant le carrousel de l'étape 2 pour Seraphine, puis objets sur Lillia pour la série de victoires.",
+          "Après le quatrième 3★, monte pour 15 étoiles K/DA et une ligne avant ; Akali 2★ équipée termine le plateau."
+        ]
+      }
+    },
+    {
+      "id": "olaf-reroll",
+      "name": "Olaf reroll",
+      "carries": [
+        "Olaf"
+      ],
+      "units": [
+        "Olaf",
+        "Taric",
+        "Annie",
+        "Braum",
+        "Karthus",
+        "Yorick",
+        "Zac"
+      ],
+      "ta": {
+        "title": "Axe Crescendo Olaf",
+        "tier": "C",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-axe-crescendo-olaf",
+        "early": [
+          "Gnar",
+          "Olaf",
+          "Karthus",
+          "Annie"
+        ],
+        "items": [
+          "Guinsoo's Rageblade",
+          "Kraken's Fury",
+          "B.F. Sword",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros d'Olaf : ouverture Pentakill, objets sur Olaf et pas d'or dans l'expérience à l'étape 2 ; Annie apporte l'anti-soin sans objet.",
+          "Roll lentement au-dessus de 50 PO pour Olaf et Taric 3★, puis monte pour 6 Colosses."
+        ]
+      }
+    },
+    {
+      "id": "heartsteel-sett",
+      "name": "Heartsteel · Sett reroll",
+      "carries": [
+        "Sett",
+        "Aphelios"
+      ],
+      "units": [
+        "Sett",
+        "Aphelios",
+        "Kayn",
+        "Ezreal",
+        "K'Sante",
+        "Alune",
+        "Yone",
+        "Leona"
+      ],
+      "ta": {
+        "title": "Punch Line Sett",
+        "tier": "C",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-punch-line-sett",
+        "early": [
+          "Kayn",
+          "Sett",
+          "Ezreal",
+          "Elise"
+        ],
+        "items": [
+          "Infinity Edge",
+          "Hand of Justice",
+          "Giant's Belt",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros de Sett, qui reste toujours ton favori Heartsteel ; à 5 Heartsteel, K'Sante est le second favori.",
+          "Roll lentement au niveau 5 pour Sett 3★, puis plateau niveau 8 avec 7 Heartsteel ; les objets en trop vont sur Aphelios."
+        ]
+      }
+    },
+    {
+      "id": "elise-reroll",
+      "name": "Elise reroll",
+      "carries": [
+        "Elise",
+        "Gwen"
+      ],
+      "units": [
+        "Elise",
+        "Gwen",
+        "Jinx",
+        "Aurora",
+        "Shyvana",
+        "Swain",
+        "Annie"
+      ],
+      "ta": {
+        "title": "Bite Marks Elise",
+        "tier": "C",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 1 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-bite-marks-elise",
+        "early": [
+          "Sett",
+          "Yunara",
+          "Elise",
+          "Annie"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Hand of Justice",
+          "Giant's Belt",
+          "Sparring Gloves"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros d'Elise : objets sur elle pour la série de victoires, puis roll lentement au niveau 5 pour son 3★ ; Yunara 3★ est souvent un piège.",
+          "Plateau niveau 8 avec 7 Ionic Spark et Swain ; les objets passent sur Gwen une fois débloquée."
+        ]
+      }
+    },
+    {
+      "id": "annie-reroll",
+      "name": "Annie reroll",
+      "carries": [
+        "Annie"
+      ],
+      "units": [
+        "Annie",
+        "Tibbers",
+        "Gwen",
+        "Shyvana",
+        "Aurora",
+        "Swain",
+        "Elise",
+        "K'Sante",
+        "Jinx"
+      ],
+      "ta": {
+        "title": "Tibbers I Can't See the Stage Annie",
+        "tier": "C",
+        "situational": true,
+        "trend": "",
+        "style": "Reroll 2 PO",
+        "difficulty": "Facile",
+        "url": "https://tftacademy.com/tierlist/comps/set-19-tibbers-i-cant-see-the-stage-annie",
+        "early": [
+          "Elise",
+          "Yunara",
+          "Annie",
+          "Taric"
+        ],
+        "items": [
+          "Jeweled Gauntlet",
+          "Spear of Shojin",
+          "Giant's Belt",
+          "Tear of the Goddess"
+        ],
+        "tips": [
+          "Se joue avec l'augment de héros d'Annie : plus Tibbers reste en vie, plus elle gagne en puissance, donc protège-le ou équipe-le en tank.",
+          "Niveau 6 pour Annie 2★ et 5 Ionic Spark, puis roll lentement pour le 3★ ; sans Tibbers 3★, Shyvana devient le tank."
         ]
       }
     }
