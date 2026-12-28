@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T11:56:16.054Z",
+ "checkedAt": "2026-12-28T14:38:58.056Z",
  "fichesUpdated": "2026-12-23",
  "changes": [
   {
@@ -7,9 +7,11 @@
    "source": "tftacademy",
    "title": "Compo « ap juggs yuumi »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-yuumi",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "seen": "2026-12-23"
   }
  ],
- "errors": []
+ "errors": [
+  "bunnymuffins : Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+ ]
 }
