@@ -1,13 +1,29 @@
 {
- "checkedAt": "2026-12-30T12:59:05.043Z",
+ "checkedAt": "2026-12-31T13:19:07.925Z",
  "fichesUpdated": "2026-12-23",
  "changes": [
   {
    "kind": "new",
    "source": "tftacademy",
+   "title": "Compo « vlad romance »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-vlad-romance",
+   "date": "2026-12-31",
+   "seen": "2026-12-31"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
+   "title": "Compo « slash bros »",
+   "url": "https://tftacademy.com/tierlist/comps/set-19-slash-bros",
+   "date": "2026-12-31",
+   "seen": "2026-12-31"
+  },
+  {
+   "kind": "new",
+   "source": "tftacademy",
    "title": "Compo « ap juggs yuumi »",
    "url": "https://tftacademy.com/tierlist/comps/set-19-ap-juggs-yuumi",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "seen": "2026-12-23"
   }
  ],
